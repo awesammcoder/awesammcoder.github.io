@@ -230,7 +230,7 @@ export const CASE_STUDIES: CaseStudy[] = [
   },
   {
     slug: "devstudiolabs-invitations",
-    title: "Animated Invitation Websites with an AI Designer",
+    title: "DevStudioLabs: Animated Invitation Websites with an AI Designer",
     tagline: "Animated invitation websites with RSVP, guest lists and an AI editor, on the Cloudflare edge.",
     client: "Personal project",
     industry: "Events",
