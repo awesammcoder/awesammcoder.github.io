@@ -1,5 +1,6 @@
 import { CALENDLY, PACKAGES, PERSONAL_INFO } from "../constants/config";
 import { fmt, useLang } from "../i18n";
+import DemoChat from "./DemoChat";
 
 const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
 
@@ -76,6 +77,8 @@ export default function SmallBusiness() {
           <span className="how-title">{b.howTitle}</span>
           <ol>{b.steps.map((s, i) => <li key={s}><b>{i + 1}</b>{s}</li>)}</ol>
         </div>
+
+        <DemoChat />
 
         <div className="industry-links">
           {inds.map(([id, ind]) => <a key={id} className="chip" href={`#/for/${id}`}>{ind.name} →</a>)}

@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { useLang } from "../i18n";
 import { BusinessCta, Packages } from "./SmallBusiness";
+import DemoChat from "./DemoChat";
 
 export default function IndustryPage({ industry }: { industry: string }) {
   const { t } = useLang();
@@ -32,6 +33,8 @@ export default function IndustryPage({ industry }: { industry: string }) {
           </div>
         ))}
       </div>
+
+      <DemoChat business={industry as "real-estate" | "clinics" | "trades"} />
 
       <div className="how">
         <span className="how-title">{t.business.howTitle}</span>
