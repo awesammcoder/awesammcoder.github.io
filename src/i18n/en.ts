@@ -100,6 +100,7 @@ export const en = {
     } as Record<string, string[]>,
     placeholder: "Type a message…",
     send: "Send",
+    verify: "Please tick \"Verify you are human\" below to continue.",
     thinking: "Typing…",
     restart: "Start over",
     slots: "Available times",

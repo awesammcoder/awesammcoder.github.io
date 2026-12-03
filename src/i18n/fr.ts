@@ -101,6 +101,7 @@ export const fr: Dict = {
     } as Record<string, string[]>,
     placeholder: "Écrivez un message…",
     send: "Envoyer",
+    verify: "Veuillez cocher « Vérifiez que vous êtes humain » ci-dessous pour continuer.",
     thinking: "En train d'écrire…",
     restart: "Recommencer",
     slots: "Créneaux disponibles",

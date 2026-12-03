@@ -21,6 +21,7 @@ type Turnstile = {
   render: (el: HTMLElement, opts: Record<string, unknown>) => string;
   execute: (id: string) => void;
   reset: (id: string) => void;
+  remove: (id: string) => void;
 };
 declare global { interface Window { turnstile?: Turnstile } }
 
@@ -46,6 +47,7 @@ export default function DemoChat({ business: fixedBusiness }: { business?: Busin
   const [items, setItems] = useState<Item[]>([]);
   const [input, setInput] = useState("");
   const [busy, setBusy] = useState(false);
+  const [verifying, setVerifying] = useState(false);
   const session = useRef<string | null>(null);
   const tsBox = useRef<HTMLDivElement>(null);
   const tsWidget = useRef<string | null>(null);
@@ -61,18 +63,26 @@ export default function DemoChat({ business: fixedBusiness }: { business?: Busin
 
   const getTurnstileToken = async (): Promise<string> => {
     await loadTurnstile();
-    return new Promise((resolve, reject) => {
+    const token = new Promise<string>((resolve, reject) => {
       const ts = window.turnstile!;
-      if (tsWidget.current) ts.reset(tsWidget.current);
-      else tsWidget.current = ts.render(tsBox.current!, {
+      // Give up after 2 minutes so the chat never hangs on an unanswered check.
+      const timer = window.setTimeout(() => reject(new Error("turnstile-timeout")), 120_000);
+      const done = (fn: () => void) => { window.clearTimeout(timer); setVerifying(false); fn(); };
+      if (tsWidget.current) ts.remove(tsWidget.current);
+      tsWidget.current = ts.render(tsBox.current!, {
         sitekey: DEMO_CHAT.turnstileSiteKey,
         execution: "execute",
         appearance: "interaction-only",
-        callback: (token: string) => resolve(token),
-        "error-callback": () => reject(new Error("turnstile")),
+        language: lang === "zh" ? "zh-cn" : lang,
+        callback: (tok: string) => done(() => resolve(tok)),
+        "error-callback": () => done(() => reject(new Error("turnstile"))),
+        "timeout-callback": () => done(() => reject(new Error("turnstile-timeout"))),
+        // Cloudflare wants a click: say so instead of showing "Typing…".
+        "before-interactive-callback": () => setVerifying(true),
       });
       ts.execute(tsWidget.current!);
     });
+    return token;
   };
 
   const send = async (text: string) => {
@@ -117,11 +127,13 @@ export default function DemoChat({ business: fixedBusiness }: { business?: Busin
         ...(data.events ?? []).map(event => ({ kind: "event" as const, event })),
         { kind: "msg", role: "assistant", text: data.reply?.trim() || c.refused },
       ]);
-    } catch {
-      setItems(prev => [...prev.slice(0, -1), { kind: "error", text: c.errorGeneric }]);
+    } catch (err) {
+      const botCheck = err instanceof Error && err.message.startsWith("turnstile");
+      setItems(prev => [...prev.slice(0, -1), { kind: "error", text: botCheck ? c.errorBot : c.errorGeneric }]);
       setInput(msg);
     } finally {
       setBusy(false);
+      setVerifying(false);
     }
   };
 
@@ -164,7 +176,7 @@ export default function DemoChat({ business: fixedBusiness }: { business?: Busin
           if (ev.type === "booked") return <div key={i} className="demo-card ok"><b>✓ {c.booked}</b><span>{ev.slot} · {ev.name} · {ev.contact} · {c.ref} {ev.ref}</span></div>;
           return <div key={i} className="demo-card ok"><b>✉ {c.lead}</b><span>{ev.name} · {ev.contact} · {ev.need}</span></div>;
         })}
-        {busy && <div className="bubble assistant typing">{c.thinking}</div>}
+        {busy && <div className="bubble assistant typing">{verifying ? c.verify : c.thinking}</div>}
         {items.length === 0 && (
           <div className="demo-suggest">
             {suggestions.map(s => <button key={s} className="chip" onClick={() => send(s)}>{s}</button>)}

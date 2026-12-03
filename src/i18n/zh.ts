@@ -101,6 +101,7 @@ export const zh: Dict = {
     } as Record<string, string[]>,
     placeholder: "输入消息…",
     send: "发送",
+    verify: "请勾选下方的“确认您是真人”后继续。",
     thinking: "正在输入…",
     restart: "重新开始",
     slots: "可预约时间",
