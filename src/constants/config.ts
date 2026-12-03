@@ -64,8 +64,8 @@ export const WEBSITE_INFO = {
   title: "Sammuel Apa - Full Stack JavaScript Developer | React, Next.js, Node.js Expert",
   description: `Full Stack JavaScript Developer with ${PERSONAL_INFO.yearsOfExperience}+ years experience. Expert in React, Next.js, Vue.js, Node.js, AI integration (Claude API, ChatGPT), and real-time applications. Available for hire.`,
   keywords: "full stack developer, javascript developer, react developer, nextjs developer, nodejs developer, AI integration, WebRTC, remote developer philippines, sammuel apa",
-  url: "https://awesammcoder.github.io/",
-  ogImage: "https://awesammcoder.github.io/images/personal/awesammcoder.jpg",
+  url: "https://devstudiolabs.com/",
+  ogImage: "https://devstudiolabs.com/images/personal/awesammcoder.jpg",
 };
 
 // Resume/CV
@@ -88,7 +88,7 @@ export const CONTACT_FORM = {
 export const WORK_EXPERIENCE = [
   {
     year: "2024",
-    date: "April 2024 - Present",
+    date: "April 2024 - December 2025",
     title: "Full Stack JavaScript Developer",
     company: "Studio Corsair",
     location: "San Francisco, CA (Remote)",
