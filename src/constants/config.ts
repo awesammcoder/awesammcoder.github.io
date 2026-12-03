@@ -1,4 +1,4 @@
-import imgAwesammcoder from "../assets/images/personal/awesammcoder.jpg";
+import imgAwesammcoder from "../assets/images/personal/awesammcoder-memoji.webp";
 import imgTuxxFetch1 from "../assets/images/projects/tuxx-fetch-1.png";
 import imgTuxxFetch2 from "../assets/images/projects/tuxx-fetch-2.png";
 import imgChatPilot from "../assets/images/projects/chat-pilot-1.png";
@@ -38,9 +38,9 @@ const completedYearsSince = (start: Date): number => {
 // Personal Information
 export const PERSONAL_INFO = {
   name: "Sammuel Apa",
-  title: "Full Stack JavaScript Developer",
+  title: "AI Integration Engineer & Full-Stack Developer",
   subtitle: "AI Integration Specialist | Real-Time Application Expert",
-  email: "awesammcoder@gmail.com",
+  email: "samm@devstudiolabs.com",
   // Region only — no phone number and no street address is published.
   location: "Pampanga, Philippines",
   profileImage: imgAwesammcoder,
@@ -64,8 +64,8 @@ export const WEBSITE_INFO = {
   title: "Sammuel Apa - Full Stack JavaScript Developer | React, Next.js, Node.js Expert",
   description: `Full Stack JavaScript Developer with ${PERSONAL_INFO.yearsOfExperience}+ years experience. Expert in React, Next.js, Vue.js, Node.js, AI integration (Claude API, ChatGPT), and real-time applications. Available for hire.`,
   keywords: "full stack developer, javascript developer, react developer, nextjs developer, nodejs developer, AI integration, WebRTC, remote developer philippines, sammuel apa",
-  url: "https://awesammcoder.github.io/",
-  ogImage: "https://awesammcoder.github.io/images/personal/awesammcoder.jpg",
+  url: "https://devstudiolabs.com/",
+  ogImage: "https://devstudiolabs.com/images/personal/awesammcoder-avatar.jpg",
 };
 
 // Resume/CV
@@ -87,8 +87,21 @@ export const CONTACT_FORM = {
 // Work Experience
 export const WORK_EXPERIENCE = [
   {
+    year: "2026",
+    date: "January 2026 - Present",
+    title: "Full Stack Developer",
+    company: "LifeOS by Venturis 13",
+    location: "Remote",
+    description: "AI agents, TypeScript monorepo (Hono, Next.js 16, Expo), PostgreSQL + Prisma, pgvector, Twilio, Stripe",
+    highlights: [
+      "Extended the ATHENA and TARA AI agents with tool calling, including Twilio phone calls behind user approval",
+      "Shipped the invitation campaign site end to end in 11 languages with bot protection",
+      "Hardened security across OAuth, invites and Google sign-in; added a Playwright E2E job to CI",
+    ],
+  },
+  {
     year: "2024",
-    date: "April 2024 - Present",
+    date: "April 2024 - December 2025",
     title: "Full Stack JavaScript Developer",
     company: "Studio Corsair",
     location: "San Francisco, CA (Remote)",
