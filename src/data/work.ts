@@ -15,9 +15,9 @@ import imgFreight from "../assets/images/projects/freight-calculator.png";
 
 // Screenshots taken by running each repo locally with demo data, converted to
 // WebP. Keyed by "<repo>-<n>".
-const SHOTS = import.meta.glob<string>("../assets/work/*.webp", { eager: true, query: "?url", import: "default" });
+const SHOTS = import.meta.glob<string>("../assets/work/*.{webp,svg}", { eager: true, query: "?url", import: "default" });
 const img = (key: string): string => {
-  const src = SHOTS[`../assets/work/${key}.webp`];
+  const src = SHOTS[`../assets/work/${key}.webp`] ?? SHOTS[`../assets/work/${key}.svg`];
   if (!src) throw new Error(`Missing screenshot: ${key}`);
   return src;
 };
@@ -124,8 +124,8 @@ export const CASE_STUDIES: CaseStudy[] = [
       "Plan → review → CI-gated merge workflow; 380+ commits from me",
     ],
     stack: ["TypeScript", "Hono", "Next.js 16", "React 19", "Expo", "PostgreSQL", "Prisma", "pgvector", "Claude API", "OpenAI", "Twilio", "Stripe", "Playwright"],
-    shots: [],
-    note: "Private product, so no screenshots here. Happy to walk through the architecture on a call.",
+    shots: [s("ai-operating-system-diagram", "Architecture overview: web, mobile and sign-up clients, the API, two AI agents with an approval gate, and the database")],
+    note: "Private product, so this is a diagram rather than screenshots. Happy to walk through the architecture on a call.",
   },
   {
     slug: "casino-management-system",
@@ -443,7 +443,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       "Implements MCP Streamable HTTP + OAuth end to end",
     ],
     stack: ["Node.js", "MCP SDK", "OAuth 2.1", "Playwright", "Docker", "Cloudflare Tunnel"],
-    shots: [],
+    shots: [s("mcp-hub-diagram", "Architecture overview: Claude → Cloudflare edge → isolated MCP servers, with a human-in-the-loop step for anything that sends data")],
     repos: [{ name: "mcp-hub", private: true }],
   },
   {

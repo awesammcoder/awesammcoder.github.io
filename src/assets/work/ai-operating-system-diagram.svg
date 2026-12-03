@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#141826"/><stop offset="1" stop-color="#0d1017"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b7bff"/><stop offset="1" stop-color="#4fd1a5"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7a8193"/></marker>
+    <style>
+      .box{fill:#1b2030;stroke:#2c3347;stroke-width:2}
+      .hot{fill:#211d3d;stroke:#8b7bff;stroke-width:2.5}
+      .ok{fill:#17282a;stroke:#4fd1a5;stroke-width:2.5}
+      .t{fill:#eef0f5;font-size:30px;font-weight:700}
+      .s{fill:#a7adbd;font-size:22px}
+      .xs{fill:#7a8193;font-size:19px;letter-spacing:2px;font-weight:600}
+      .line{stroke:#7a8193;stroke-width:2.5;fill:none}
+    </style>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <text x="80" y="92" class="xs">ARCHITECTURE OVERVIEW</text>
+  <text x="80" y="140" fill="#eef0f5" font-size="42" font-weight="700">AI operating system for life &amp; business</text>
+  <rect x="80" y="160" width="180" height="5" rx="2" fill="url(#accent)"/>
+
+  <!-- clients -->
+  <rect class="box" x="80" y="260" width="300" height="130" rx="18"/>
+  <text x="110" y="318" class="t">Web app</text><text x="110" y="356" class="s">Next.js 16 · React 19</text>
+  <rect class="box" x="80" y="430" width="300" height="130" rx="18"/>
+  <text x="110" y="488" class="t">Mobile app</text><text x="110" y="526" class="s">Expo · React Native</text>
+  <rect class="box" x="80" y="600" width="300" height="130" rx="18"/>
+  <text x="110" y="658" class="t">Sign-up funnel</text><text x="110" y="696" class="s">11 languages · Turnstile</text>
+
+  <!-- API -->
+  <rect class="box" x="500" y="330" width="300" height="330" rx="18"/>
+  <text x="530" y="392" class="t">API</text><text x="530" y="430" class="s">Hono · TypeScript</text>
+  <text x="530" y="490" class="s">Auth &amp; signed OAuth</text>
+  <text x="530" y="528" class="s">Integrations</text>
+  <text x="530" y="566" class="s">Stripe billing</text>
+  <text x="530" y="604" class="s">Zod contracts</text>
+
+  <!-- agents -->
+  <rect class="hot" x="920" y="250" width="320" height="250" rx="18"/>
+  <text x="950" y="310" class="t">Two AI agents</text>
+  <text x="950" y="350" class="s">Personal · Business</text>
+  <text x="950" y="400" class="s">Tool-calling loop</text>
+  <text x="950" y="438" class="s">Anthropic + OpenAI</text>
+  <text x="950" y="476" class="s">(provider-agnostic)</text>
+
+  <!-- approval -->
+  <rect class="ok" x="920" y="560" width="320" height="130" rx="18"/>
+  <text x="950" y="618" class="t">User approval</text><text x="950" y="656" class="s">before real-world actions</text>
+
+  <!-- tools -->
+  <rect class="box" x="1330" y="250" width="200" height="110" rx="18"/>
+  <text x="1355" y="300" class="t">Calendar</text><text x="1355" y="336" class="s">events</text>
+  <rect class="box" x="1330" y="390" width="200" height="110" rx="18"/>
+  <text x="1355" y="440" class="t">Gmail</text><text x="1355" y="476" class="s">&amp; Drive</text>
+  <rect class="box" x="1330" y="560" width="200" height="130" rx="18"/>
+  <text x="1355" y="612" class="t">Phone</text><text x="1355" y="650" class="s">calls · Twilio</text>
+
+  <!-- data -->
+  <rect class="box" x="500" y="760" width="740" height="130" rx="18"/>
+  <text x="530" y="818" class="t">PostgreSQL + Prisma</text>
+  <text x="530" y="856" class="s">goals · budgets · tasks · documents (pgvector semantic search)</text>
+
+  <!-- arrows -->
+  <path class="line" d="M380 325 C440 325 440 420 500 420" marker-end="url(#arrow)"/>
+  <path class="line" d="M380 495 L500 495" marker-end="url(#arrow)"/>
+  <path class="line" d="M380 665 C440 665 440 580 500 580" marker-end="url(#arrow)"/>
+  <path class="line" d="M800 420 C860 420 860 375 920 375" marker-end="url(#arrow)"/>
+  <path class="line" d="M1080 500 L1080 560" marker-end="url(#arrow)"/>
+  <path class="line" d="M1240 320 L1330 305" marker-end="url(#arrow)"/>
+  <path class="line" d="M1240 420 L1330 445" marker-end="url(#arrow)"/>
+  <path class="line" d="M1240 625 L1330 625" marker-end="url(#arrow)"/>
+  <path class="line" d="M650 660 L650 760" marker-end="url(#arrow)"/>
+  <path class="line" d="M1080 690 L1080 760" marker-end="url(#arrow)"/>
+
+  <text x="80" y="950" class="s">Private product: diagram only, no screenshots. Tested end to end with Playwright in CI.</text>
+</svg>

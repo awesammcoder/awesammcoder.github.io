@@ -391,3 +391,6 @@
 .demo-turnstile { display: flex; justify-content: center; padding-bottom: 10px; }
 .demo-note { color: var(--text-3); font-size: 0.78rem; padding: 0 18px 14px; }
 @media (max-width: 600px) { .demo-log { height: 420px; padding: 14px; } .bubble { max-width: 90%; } .demo-input .btn:last-child:not(.primary) { display: none; } }
+
+// Diagrams (SVG) must be shown whole, not cropped like screenshots.
+.feature .media img[src$=".svg"], .card .thumb img[src$=".svg"], .gallery .frame img[src$=".svg"] { object-fit: contain; object-position: center; background: #0d1017; }

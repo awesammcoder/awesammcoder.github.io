@@ -26,8 +26,8 @@ export const CONTENT_ZH: ContentOverlay = {
         "TypeScript Turborepo 单体仓库：Hono API、Next.js 16 / React 19 网页应用、Expo 移动应用、PostgreSQL + Prisma",
         "计划 → 评审 → CI 把关合并的工作流程；我提交了 380 多次代码"
       ],
-      "captions": [],
-      "note": "这是私有产品，因此此处不展示截图。可在通话中讲解其架构。"
+      "captions": ["架构概览：网页端、移动端与注册流程，API，两个带审批环节的 AI 智能体，以及数据库"],
+      "note": "这是私有产品，因此这里展示架构图而非截图。可在通话中讲解其架构。"
     },
     "devstudiolabs-invitations": {
       title: "DevStudioLabs：配备 AI 设计师的动态邀请函网站",
@@ -322,7 +322,7 @@ export const CONTENT_ZH: ContentOverlay = {
         "边缘防护：WAF 规则与限流；登录锁定",
         "端到端实现 MCP Streamable HTTP + OAuth",
       ],
-      captions: [],
+      captions: ["架构概览：Claude → Cloudflare 边缘 → 隔离的 MCP 服务器；任何发送数据的操作都需人工确认"],
     },
     "how-it-works-studio": {
       title: "How It Works Studio：AI 导演的 3D 科普视频",
