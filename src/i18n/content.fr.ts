@@ -26,8 +26,8 @@ export const CONTENT_FR: ContentOverlay = {
         "Monorepo Turborepo en TypeScript : API Hono, application web Next.js 16 / React 19, application mobile Expo, PostgreSQL + Prisma",
         "Processus plan → revue → fusion conditionnée à la CI ; plus de 380 commits de ma part"
       ],
-      "captions": [],
-      "note": "Produit privé, donc pas de captures d'écran ici. Je peux présenter l'architecture lors d'un appel."
+      "captions": ["Vue d'ensemble de l'architecture : clients web, mobile et inscription, l'API, deux agents IA avec une étape d'approbation, et la base de données"],
+      "note": "Produit privé : un schéma plutôt que des captures d'écran. Je peux présenter l'architecture lors d'un appel."
     },
     "devstudiolabs-invitations": {
       title: "DevStudioLabs : sites d'invitation animés avec un designer IA",
@@ -333,7 +333,7 @@ export const CONTENT_FR: ContentOverlay = {
         "Protection en périphérie avec règles WAF et limitation de débit ; verrouillage après échecs de connexion",
         "Implémente MCP Streamable HTTP + OAuth de bout en bout",
       ],
-      captions: [],
+      captions: ["Vue d'ensemble de l'architecture : Claude → périphérie Cloudflare → serveurs MCP isolés, avec une validation humaine pour tout envoi de données"],
     },
     "how-it-works-studio": {
       title: "How It Works Studio : vidéos explicatives 3D dirigées par l'IA",

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#141826"/><stop offset="1" stop-color="#0d1017"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b7bff"/><stop offset="1" stop-color="#4fd1a5"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7a8193"/></marker>
+    <style>
+      .box{fill:#1b2030;stroke:#2c3347;stroke-width:2}
+      .hot{fill:#211d3d;stroke:#8b7bff;stroke-width:2.5}
+      .ok{fill:#17282a;stroke:#4fd1a5;stroke-width:2.5}
+      .zone{fill:none;stroke:#3a4260;stroke-width:2;stroke-dasharray:10 8}
+      .t{fill:#eef0f5;font-size:30px;font-weight:700}
+      .s{fill:#a7adbd;font-size:22px}
+      .xs{fill:#7a8193;font-size:19px;letter-spacing:2px;font-weight:600}
+      .line{stroke:#7a8193;stroke-width:2.5;fill:none}
+      .step{fill:#8b7bff;font-size:22px;font-weight:700}
+    </style>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <text x="80" y="92" class="xs">ARCHITECTURE OVERVIEW</text>
+  <text x="80" y="140" fill="#eef0f5" font-size="42" font-weight="700">mcp-hub: custom tools for Claude, safely</text>
+  <rect x="80" y="160" width="180" height="5" rx="2" fill="url(#accent)"/>
+
+  <!-- Claude -->
+  <rect class="hot" x="80" y="300" width="280" height="160" rx="18"/>
+  <text x="110" y="364" class="t">Claude</text>
+  <text x="110" y="402" class="s">web &amp; mobile app</text>
+  <text x="110" y="436" class="s">custom connector</text>
+
+  <!-- edge -->
+  <rect class="box" x="470" y="270" width="300" height="220" rx="18"/>
+  <text x="500" y="330" class="t">Cloudflare edge</text>
+  <text x="500" y="372" class="s">WAF: Anthropic IPs only</text>
+  <text x="500" y="408" class="s">Rate limiting</text>
+  <text x="500" y="444" class="s">Tunnel (no open ports)</text>
+
+  <!-- server zone -->
+  <rect class="zone" x="880" y="220" width="640" height="560" rx="24"/>
+  <text x="910" y="262" class="xs">DOCKER · READ-ONLY · NON-ROOT · ISOLATED</text>
+  <rect class="box" x="910" y="290" width="270" height="170" rx="18"/>
+  <text x="940" y="350" class="t">OAuth 2.1</text>
+  <text x="940" y="390" class="s">sign-in, rotating</text>
+  <text x="940" y="424" class="s">refresh tokens</text>
+  <rect class="box" x="1220" y="290" width="270" height="170" rx="18"/>
+  <text x="1250" y="350" class="t">MCP server</text>
+  <text x="1250" y="390" class="s">Streamable HTTP</text>
+  <text x="1250" y="424" class="s">one per container</text>
+  <rect class="box" x="1220" y="500" width="270" height="250" rx="18"/>
+  <text x="1250" y="560" class="t">Tools</text>
+  <text x="1250" y="600" class="s">search</text>
+  <text x="1250" y="636" class="s">only-new results</text>
+  <text x="1250" y="672" class="s">details · status</text>
+  <text x="1250" y="708" class="s">prepare / submit</text>
+  <rect class="box" x="910" y="500" width="270" height="250" rx="18"/>
+  <text x="940" y="560" class="t">Browser</text>
+  <text x="940" y="600" class="s">automation with a</text>
+  <text x="940" y="636" class="s">persistent session</text>
+
+  <!-- approval flow -->
+  <rect class="ok" x="80" y="590" width="690" height="250" rx="18"/>
+  <text x="110" y="648" class="t">Human-in-the-loop for anything that sends data</text>
+  <text x="110" y="702" class="step">1</text><text x="140" y="702" class="s">prepare: fill the form, return a screenshot + token</text>
+  <text x="110" y="746" class="step">2</text><text x="140" y="746" class="s">the user reviews it in Claude and confirms</text>
+  <text x="110" y="790" class="step">3</text><text x="140" y="790" class="s">submit: only with a valid, unexpired token</text>
+
+  <!-- arrows -->
+  <path class="line" d="M360 380 L470 380" marker-end="url(#arrow)"/>
+  <path class="line" d="M770 380 L910 375" marker-end="url(#arrow)"/>
+  <path class="line" d="M1180 375 L1220 375" marker-end="url(#arrow)"/>
+  <path class="line" d="M1355 460 L1355 500" marker-end="url(#arrow)"/>
+  <path class="line" d="M1220 625 L1180 625" marker-end="url(#arrow)"/>
+  <path class="line" d="M770 715 C840 715 840 680 910 680" marker-end="url(#arrow)"/>
+
+  <text x="80" y="950" class="s">Personal tool: diagram of the deployed setup.</text>
+</svg>
