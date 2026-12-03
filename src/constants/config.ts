@@ -1,4 +1,4 @@
-import imgAwesammcoder from "../assets/images/personal/awesammcoder-illustrated.jpg";
+import imgAwesammcoder from "../assets/images/personal/awesammcoder-avatar.svg";
 import imgTuxxFetch1 from "../assets/images/projects/tuxx-fetch-1.png";
 import imgTuxxFetch2 from "../assets/images/projects/tuxx-fetch-2.png";
 import imgChatPilot from "../assets/images/projects/chat-pilot-1.png";
@@ -65,7 +65,7 @@ export const WEBSITE_INFO = {
   description: `Full Stack JavaScript Developer with ${PERSONAL_INFO.yearsOfExperience}+ years experience. Expert in React, Next.js, Vue.js, Node.js, AI integration (Claude API, ChatGPT), and real-time applications. Available for hire.`,
   keywords: "full stack developer, javascript developer, react developer, nextjs developer, nodejs developer, AI integration, WebRTC, remote developer philippines, sammuel apa",
   url: "https://devstudiolabs.com/",
-  ogImage: "https://devstudiolabs.com/images/personal/awesammcoder-illustrated.jpg",
+  ogImage: "https://devstudiolabs.com/images/personal/awesammcoder-avatar.jpg",
 };
 
 // Resume/CV
