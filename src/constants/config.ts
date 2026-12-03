@@ -89,7 +89,7 @@ export const WORK_EXPERIENCE = [
   {
     year: "2026",
     date: "January 2026 - Present",
-    title: "Full Stack Developer (Side Project)",
+    title: "Full Stack Developer",
     company: "LifeOS by Venturis 13",
     location: "Remote",
     description: "AI agents, TypeScript monorepo (Hono, Next.js 16, Expo), PostgreSQL + Prisma, pgvector, Twilio, Stripe",

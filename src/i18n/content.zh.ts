@@ -624,7 +624,7 @@ export const CONTENT_ZH: ContentOverlay = {
   },
   experience: {
     "LifeOS by Venturis 13": {
-      "title": "全栈开发者（兼职项目）",
+      "title": "全栈开发者",
       "description": "AI 智能体、TypeScript 单体仓库（Hono、Next.js 16、Expo）、PostgreSQL + Prisma、pgvector、Twilio、Stripe",
       "highlights": [
         "为 ATHENA 和 TARA AI 智能体扩展工具调用，包括经用户批准后的 Twilio 电话呼叫",

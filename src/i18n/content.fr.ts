@@ -686,7 +686,7 @@ export const CONTENT_FR: ContentOverlay = {
   },
   experience: {
     "LifeOS by Venturis 13": {
-      "title": "Développeur full-stack (projet parallèle)",
+      "title": "Développeur full-stack",
       "description": "Agents IA, monorepo TypeScript (Hono, Next.js 16, Expo), PostgreSQL + Prisma, pgvector, Twilio, Stripe",
       "highlights": [
         "Extension des agents IA ATHENA et TARA avec des appels d'outils, dont des appels téléphoniques Twilio soumis à l'approbation de l'utilisateur",
