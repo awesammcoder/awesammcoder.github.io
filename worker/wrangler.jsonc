@@ -22,8 +22,7 @@
     {
       "binding": "DB",
       "database_name": "devstudiolabs-demo-chat",
-      // Fill in after `npx wrangler d1 create devstudiolabs-demo-chat`.
-      "database_id": "00000000-0000-0000-0000-000000000000"
+      "database_id": "4c2046f0-6973-4450-b197-ff90e3a2c99c"
     }
   ],
   "observability": { "enabled": true }

@@ -85,8 +85,8 @@ export const CALENDLY = {
 // Override both locally with VITE_DEMO_CHAT_URL / VITE_TURNSTILE_SITE_KEY.
 export const DEMO_CHAT = {
   endpoint: import.meta.env.VITE_DEMO_CHAT_URL || "https://demo.devstudiolabs.com/api/chat",
-  // Fill in after creating the Turnstile widget in Cloudflare. Empty = chat box hidden.
-  turnstileSiteKey: import.meta.env.VITE_TURNSTILE_SITE_KEY || "",
+  // Public Turnstile site key (devstudiolabs.com widget). Empty = chat box hidden.
+  turnstileSiteKey: import.meta.env.VITE_TURNSTILE_SITE_KEY || "0x4AAAAAAGeDuhJUfjmoRGZg",
 };
 
 // Fixed-price packages for small businesses (USD). Names and contents are in src/i18n (business.packages).
