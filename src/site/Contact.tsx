@@ -1,5 +1,5 @@
 import { FormEvent, useState } from "react";
-import { PERSONAL_INFO, CONTACT_FORM, CALENDLY, SOCIAL_LINKS } from "../constants/config";
+import { PERSONAL_INFO, CONTACT_FORM, CALENDLY } from "../constants/config";
 import { useLang } from "../i18n";
 
 export default function Contact() {
@@ -42,7 +42,6 @@ export default function Contact() {
             <div className="direct">
               <a href={CALENDLY.url} target="_blank" rel="noreferrer">{c.calendly}</a>
               <a href={`mailto:${PERSONAL_INFO.email}`}>✉ {PERSONAL_INFO.email}</a>
-              <a href={SOCIAL_LINKS.linkedin.url} target="_blank" rel="noreferrer">in linkedin.com/in/{SOCIAL_LINKS.linkedin.username}</a>
               <span>📍 {PERSONAL_INFO.location}: {c.hours}</span>
             </div>
           </div>

@@ -7,6 +7,7 @@ export const zh: Dict = {
     caseTitle: "{title} · 案例研究 · Sammuel Apa",
   },
   nav: {
+    business: "企业服务",
     ai: "AI",
     services: "服务",
     work: "作品",
@@ -35,6 +36,98 @@ export const zh: Dict = {
     statCountries: "个国家：菲律宾、柬埔寨、泰国、美国和澳大利亚的团队",
     workedWith: "合作过的企业",
   },
+  business: {
+    eyebrow: "专为小企业",
+    title: "下班后，也不再错过任何咨询。",
+    intro:
+      "我为美国和澳大利亚的小企业搭建 AI 助手、在线预约和报价工具。每一条咨询都能立即得到回复，并直接进入您的日历或收件箱。大约一周即可完成并上线。",
+    offers: [
+      {
+        ico: "✦",
+        title: "AI 咨询助手",
+        text: "根据您自己的资料，全天候解答关于服务、价格和档期的问题，收集客户联系方式，并通过邮件或短信把高意向客户交给您。",
+      },
+      {
+        ico: "▦",
+        title: "在线预约与信息登记",
+        text: "客户自行选择时间，填写登记或报价信息（可上传照片），并立即收到确认。可对接 Google 或 Outlook 日历、Calendly，并尽可能对接 HealthEngine/Boulevard 这类工具。",
+      },
+      {
+        ico: "⚡",
+        title: "工作流程自动化",
+        text: "咨询自动进入您的 CRM（如 HubSpot）、自动回复、发票与 QuickBooks 同步、提醒通知：重复繁琐的行政工作，交给软件完成。",
+      },
+    ],
+    howTitle: "合作流程",
+    steps: ["15 分钟通话", "固定报价", "约 7 天上线", "14 天免费调整"],
+    packagesEyebrow: "固定价格套餐",
+    packagesTitle: "选择适合您的起点",
+    packages: {
+      quickFix: {
+        name: "快速修复",
+        includes: ["修复失效的联系表单和按钮", "添加预约链接或报价表单", "自动回复邮件，让每条咨询都有回应"],
+      },
+      assistant: {
+        name: "AI 咨询助手",
+        includes: ["基于您的网站和常见问题训练的助手", "收集潜在客户：姓名、联系方式和需求", "通过邮件或短信转交给您", "14 天免费调整"],
+      },
+      booking: {
+        name: "预约 + 自动化",
+        includes: ["在线预约或信息登记流程", "对接日历或 CRM", "自动确认和提醒", "14 天免费调整"],
+      },
+    },
+    popular: "最受欢迎",
+    from: "{price} 起",
+    terms: "固定价格 · 约 7 天",
+    priceNote: "价格以 USD 计。开工前即确定您的价格，不再变动。",
+    ctaTitle: "想看看这套方案用在您的生意上是什么样子？",
+    ctaCall: "预约免费通话",
+    ctaEmail: "发邮件至 {email}",
+    trust: "工作时间与澳大利亚重叠；美国客户可安排晚间通话。",
+  },
+  industries: {
+    back: "← 专为小企业",
+    examplesTitle: "我能为您搭建什么",
+    recommended: "推荐套餐",
+    items: {
+      "real-estate": {
+        name: "房地产中介",
+        title: "每一条房源咨询都有回应，哪怕是晚上 10 点。",
+        intro:
+          "买家、卖家和租客常在下班后和周末咨询，而最先回复的经纪人往往能拿下看房预约。AI 助手即时回复、安排看房，并把优质客户交给您。",
+        examples: [
+          { title: "全天候房源咨询", text: "根据您自己的数据解答关于房源、指导价和看房时间的问题，并收集姓名、电话和预算。" },
+          { title: "看房预约", text: "买家自选开放看房或私人看房时段，自动同步到您的日历，并发送提醒。" },
+          { title: "估价申请", text: "卖家提交房产信息申请估价，您会通过邮件或短信收到一条可以直接跟进的线索。" },
+        ],
+        package: "assistant",
+      },
+      clinics: {
+        name: "诊所与医美机构",
+        title: "前台下班了，预约照样排满。",
+        intro:
+          "患者常在晚上查找信息、预约就诊。为他们提供即时回复和在线登记，让您的团队每天一早面对的是已预约的咨询，而不是一堆语音留言。",
+        examples: [
+          { title: "新患者登记", text: "首次就诊前在线填写登记表，并直接发送给您的团队。" },
+          { title: "咨询预约", text: "患者选择符合您排班的时间，并尽可能与您的日历或预约工具相连。" },
+          { title: "下班后常见问题", text: "费用、报销、就诊前准备和交通路线，都根据您自己的资料解答；任何医疗问题都会转交给您的员工。" },
+        ],
+        package: "booking",
+      },
+      trades: {
+        name: "技工与上门服务",
+        title: "把未接来电变成已预约的订单。",
+        intro:
+          "您在干活时接不了电话，而联系不上您的客户就会打给下一家。自动接住每一条咨询和报价请求。",
+        examples: [
+          { title: "带照片的报价请求", text: "客户描述需求并上传照片，您在上门前就能报价。" },
+          { title: "上门时间预约", text: "客户选择符合您日程的时间段，并收到短信或邮件提醒。" },
+          { title: "紧急情况分流", text: "紧急活儿会被标记并立即发送到您的手机；常规需求则在收件箱里等您处理。" },
+        ],
+        package: "booking",
+      },
+    },
+  },
   ai: {
     eyebrow: "✦ AI 工程",
     title: "在生产环境中安全地真正干活的 AI",
@@ -47,7 +140,7 @@ export const zh: Dict = {
         title: "智能体工作流",
         why: "模型不只是聊天，而是执行操作（分诊、审查、运行预设流程）。",
         proofs: [
-          { text: "LifeOS：ATHENA 与 TARA 智能体，可通过工具调用处理目标、预算、日历和文档", slug: "lifeos" },
+          { text: "AI 人生规划平台：个人与企业智能体，可通过工具调用处理目标、预算、日历和文档", slug: "ai-operating-system" },
           { text: "chat-pilot：一个智能体工作台，分诊 GitHub、Slack 和 WhatsApp 消息，并运行 Claude Code 预设流程", slug: "chat-pilot" },
           { text: "voice-claude：基于 Claude Agent SDK 的助手，配备自定义工具和并行辅助智能体", slug: "voice-claude" },
           { text: "How It Works Studio：多智能体流水线，负责策划、搭建并渲染 3D 科普视频", slug: "how-it-works-studio" },
@@ -67,7 +160,7 @@ export const zh: Dict = {
         title: "人工审批与代码级安全",
         why: "企业需要的 AI 必须经过审批才能行动，并留有审计记录。",
         proofs: [
-          { text: "LifeOS：经用户批准后才通过 Twilio 拨打电话", slug: "lifeos" },
+          { text: "AI 人生规划平台：经用户批准后才通过 Twilio 拨打电话", slug: "ai-operating-system" },
           { text: "审批队列绑定到确切的提交 SHA，并提供演练（dry-run）和暂停开关", slug: "chat-pilot" },
           { text: "“准备 → 确认”流程使用会过期的令牌，未经明确同意，什么都不会发送", slug: "mcp-hub" },
           { text: "通过 PreToolUse 钩子以语音确认写入操作", slug: "voice-claude" },
@@ -78,7 +171,7 @@ export const zh: Dict = {
         title: "嵌入真实产品的 AI 功能",
         why: "用户期望 AI 融入工作流程，而不是生硬地外挂上去。",
         proofs: [
-          { text: "LifeOS 中基于 pgvector 的用户文档语义搜索", slug: "lifeos" },
+          { text: "基于 pgvector 的用户文档语义搜索", slug: "ai-operating-system" },
           { text: "AI 编辑器：先向用户提问，再设计出邀请函网站", slug: "devstudiolabs-invitations" },
           { text: "借助 Claude 视觉能力，从截图导入歌曲", slug: "easychords" },
           { text: "语义化邮件路由，取代脆弱的过滤规则", slug: "aifilter" },

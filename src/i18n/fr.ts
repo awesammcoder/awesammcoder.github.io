@@ -7,6 +7,7 @@ export const fr: Dict = {
     caseTitle: "{title} · Étude de cas · Sammuel Apa",
   },
   nav: {
+    business: "Pour les entreprises",
     ai: "IA",
     services: "Services",
     work: "Réalisations",
@@ -35,6 +36,98 @@ export const fr: Dict = {
     statCountries: "pays : équipes PH, KH, TH, US et AU",
     workedWith: "J'ai travaillé avec",
   },
+  business: {
+    eyebrow: "Pour les petites entreprises",
+    title: "Ne perdez plus de demandes en dehors des heures d'ouverture.",
+    intro:
+      "J'installe des assistants IA, des outils de réservation en ligne et de demande de devis pour les petites entreprises aux États-Unis et en Australie. Chaque demande reçoit une réponse immédiate et arrive directement dans votre agenda ou votre boîte mail. Le tout conçu et en ligne en une semaine environ.",
+    offers: [
+      {
+        ico: "✦",
+        title: "Assistant IA pour vos demandes",
+        text: "Il répond 24 h/24, 7 j/7 aux questions sur vos services, vos tarifs et vos disponibilités à partir de vos propres informations, recueille les coordonnées et vous transmet les prospects chauds par e-mail ou SMS.",
+      },
+      {
+        ico: "▦",
+        title: "Réservation et formulaires en ligne",
+        text: "Vos clients choisissent un créneau, remplissent leur formulaire d'accueil ou de devis (photos comprises) et reçoivent une confirmation immédiate. Compatible avec les agendas Google ou Outlook, Calendly et, si possible, les outils du type HealthEngine ou Boulevard.",
+      },
+      {
+        ico: "⚡",
+        title: "Automatisation des tâches",
+        text: "Les demandes envoyées dans votre CRM (HubSpot, etc.), les réponses automatiques, la synchronisation des factures avec QuickBooks, les rappels : toute l'administration répétitive, prise en charge par le logiciel.",
+      },
+    ],
+    howTitle: "Comment ça se passe",
+    steps: ["Appel de 15 min", "Devis à prix fixe", "En ligne en ~7 jours", "14 jours d'ajustements offerts"],
+    packagesEyebrow: "Forfaits à prix fixe",
+    packagesTitle: "Choisissez votre point de départ",
+    packages: {
+      quickFix: {
+        name: "Correctif rapide",
+        includes: ["Réparation des formulaires de contact et des boutons qui ne fonctionnent pas", "Ajout d'un lien de réservation ou d'un formulaire de devis", "E-mail de réponse automatique pour que chaque demande obtienne une réponse"],
+      },
+      assistant: {
+        name: "Assistant IA pour vos demandes",
+        includes: ["Assistant formé à partir de votre site et de votre FAQ", "Collecte des prospects : nom, coordonnées et besoin", "Transmission vers vous par e-mail ou SMS", "14 jours d'ajustements offerts"],
+      },
+      booking: {
+        name: "Réservation + automatisation",
+        includes: ["Parcours de réservation ou formulaire d'accueil en ligne", "Intégration à votre agenda ou à votre CRM", "Confirmations et rappels automatiques", "14 jours d'ajustements offerts"],
+      },
+    },
+    popular: "Le plus demandé",
+    from: "À partir de {price}",
+    terms: "prix fixe · ~7 jours",
+    priceNote: "Prix en USD. Votre prix est fixé avant le début des travaux.",
+    ctaTitle: "Envie de voir ce que cela donnerait pour votre entreprise ?",
+    ctaCall: "Réserver un appel gratuit",
+    ctaEmail: "Écrire à {email}",
+    trust: "Mes horaires de travail recoupent ceux de l'Australie ; appels en soirée possibles pour les clients aux États-Unis.",
+  },
+  industries: {
+    back: "← Pour les petites entreprises",
+    examplesTitle: "Ce que je mettrais en place pour vous",
+    recommended: "Forfait recommandé",
+    items: {
+      "real-estate": {
+        name: "Agences immobilières",
+        title: "Répondez à chaque demande, même à 22 h.",
+        intro:
+          "Acheteurs, vendeurs et locataires vous contactent le soir et le week-end, et c'est souvent le premier agent qui répond qui décroche le rendez-vous. Un assistant IA répond tout de suite, planifie les visites et vous transmet des prospects qualifiés.",
+        examples: [
+          { title: "Demandes sur vos annonces, 24 h/24", text: "Il répond aux questions sur vos biens, les prix indicatifs et les horaires de visite à partir de vos propres données, puis recueille le nom, le téléphone et le budget." },
+          { title: "Réservation des visites", text: "Les acheteurs choisissent un créneau de visite libre ou privée, synchronisé avec votre agenda, avec rappels automatiques." },
+          { title: "Demandes d'estimation", text: "Les vendeurs demandent une estimation en indiquant les détails de leur bien, et vous recevez par e-mail ou SMS un prospect prêt à être appelé." },
+        ],
+        package: "assistant",
+      },
+      clinics: {
+        name: "Cliniques et centres d'esthétique",
+        title: "Remplissez votre agenda pendant que l'accueil est fermé.",
+        intro:
+          "Vos patients cherchent des réponses et des rendez-vous le soir. Offrez-leur des réponses immédiates et un formulaire d'accueil en ligne : votre équipe commence la journée avec des consultations réservées plutôt qu'avec des messages vocaux.",
+        examples: [
+          { title: "Accueil des nouveaux patients", text: "Les formulaires d'accueil sont remplis en ligne avant la première visite et envoyés directement à votre équipe." },
+          { title: "Réservation de consultations", text: "Les patients choisissent un horaire adapté à votre planning, relié si possible à votre agenda ou à votre outil de réservation." },
+          { title: "Questions fréquentes en soirée", text: "Tarifs, remboursements, consignes de préparation et accès : tout est répondu à partir de vos propres informations ; toute question médicale est transmise à votre équipe." },
+        ],
+        package: "booking",
+      },
+      trades: {
+        name: "Artisans et services à domicile",
+        title: "Transformez les appels manqués en chantiers réservés.",
+        intro:
+          "Quand vous êtes sur un chantier, vous ne pouvez pas décrocher, et les clients qui ne vous joignent pas appellent le concurrent. Captez automatiquement chaque demande et chaque demande de devis.",
+        examples: [
+          { title: "Demandes de devis avec photos", text: "Vos clients décrivent les travaux et envoient des photos : vous pouvez chiffrer avant de vous déplacer." },
+          { title: "Réservation des visites sur place", text: "Vos clients choisissent une plage horaire adaptée à votre planning, avec rappels par SMS ou e-mail." },
+          { title: "Tri des urgences", text: "Les interventions urgentes sont signalées et envoyées immédiatement sur votre téléphone ; les autres attendent dans votre boîte mail." },
+        ],
+        package: "booking",
+      },
+    },
+  },
   ai: {
     eyebrow: "✦ Ingénierie IA",
     title: "Une IA qui fait un vrai travail, en toute sécurité, en production",
@@ -47,7 +140,7 @@ export const fr: Dict = {
         title: "Workflows agentiques",
         why: "Des modèles qui agissent (tri, revue, exécution de playbooks), pas seulement qui discutent.",
         proofs: [
-          { text: "LifeOS : agents ATHENA et TARA avec appels d\'outils sur les objectifs, budgets, agendas et documents", slug: "lifeos" },
+          { text: "Plateforme IA de planification de vie : agents personnel et professionnel avec appels d\'outils sur les objectifs, budgets, agendas et documents", slug: "ai-operating-system" },
           { text: "chat-pilot : un poste de pilotage d'agents qui trie GitHub, Slack et WhatsApp et exécute des playbooks Claude Code", slug: "chat-pilot" },
           { text: "voice-claude : assistant basé sur le Claude Agent SDK, avec outils sur mesure et agents auxiliaires en parallèle", slug: "voice-claude" },
           { text: "How It Works Studio : pipeline multi-agents qui planifie, construit et rend des vidéos explicatives en 3D", slug: "how-it-works-studio" },
@@ -67,7 +160,7 @@ export const fr: Dict = {
         title: "Humain dans la boucle & sécurité dans le code",
         why: "Les entreprises ont besoin d'une IA qui ne peut pas agir sans validation, avec une piste d'audit.",
         proofs: [
-          { text: "LifeOS : appels téléphoniques via Twilio passés uniquement après l\'approbation de l\'utilisateur", slug: "lifeos" },
+          { text: "Plateforme IA de planification de vie : appels téléphoniques via Twilio passés uniquement après l\'approbation de l\'utilisateur", slug: "ai-operating-system" },
           { text: "File d'approbations liée au SHA exact du commit, interrupteurs de simulation (dry-run) et de pause", slug: "chat-pilot" },
           { text: "Jetons préparer → confirmer qui expirent : rien n'est envoyé sans un oui explicite", slug: "mcp-hub" },
           { text: "Écritures confirmées à la voix via un hook PreToolUse", slug: "voice-claude" },
@@ -78,7 +171,7 @@ export const fr: Dict = {
         title: "Des fonctionnalités IA dans de vrais produits",
         why: "Les utilisateurs attendent une IA intégrée au parcours, pas plaquée dessus.",
         proofs: [
-          { text: "Recherche sémantique dans les documents des utilisateurs avec pgvector dans LifeOS", slug: "lifeos" },
+          { text: "Recherche sémantique dans les documents des utilisateurs avec pgvector", slug: "ai-operating-system" },
           { text: "Éditeur IA qui interroge l'utilisateur et conçoit un site d'invitation", slug: "devstudiolabs-invitations" },
           { text: "Import de chansons à partir de captures d'écran grâce à la vision de Claude", slug: "easychords" },
           { text: "Routage sémantique des e-mails qui remplace des règles de filtrage fragiles", slug: "aifilter" },

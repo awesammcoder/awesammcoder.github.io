@@ -9,6 +9,7 @@ export default function Nav({ mode, onToggle }: Props) {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const links: [string, string][] = [
+    [t.nav.business, "#business"],
     [t.nav.ai, "#ai"],
     [t.nav.services, "#services"],
     [t.nav.work, "#work"],
