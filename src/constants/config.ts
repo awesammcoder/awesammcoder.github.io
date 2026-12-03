@@ -81,6 +81,14 @@ export const CALENDLY = {
   businessUrl: "https://calendly.com/awesammcoder/work-opportunities",
 };
 
+// AI demo chat (worker/). The site key is public by design; the secret lives in the Worker.
+// Override both locally with VITE_DEMO_CHAT_URL / VITE_TURNSTILE_SITE_KEY.
+export const DEMO_CHAT = {
+  endpoint: import.meta.env.VITE_DEMO_CHAT_URL || "https://demo.devstudiolabs.com/api/chat",
+  // Fill in after creating the Turnstile widget in Cloudflare. Empty = chat box hidden.
+  turnstileSiteKey: import.meta.env.VITE_TURNSTILE_SITE_KEY || "",
+};
+
 // Fixed-price packages for small businesses (USD). Names and contents are in src/i18n (business.packages).
 export const PACKAGES = [
   { id: "quickFix", price: 400 },
