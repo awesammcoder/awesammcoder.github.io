@@ -107,11 +107,11 @@ export const WORK_EXPERIENCE = [
     year: "2026",
     date: "January 2026 - Present",
     title: "Full Stack Developer",
-    company: "AI life-planning startup",
+    company: "LifeOS by Venturis 13",
     location: "Remote",
     description: "AI agents, TypeScript monorepo (Hono, Next.js 16, Expo), PostgreSQL + Prisma, pgvector, Twilio, Stripe",
     highlights: [
-      "Extended the platform's two AI agents with tool calling, including Twilio phone calls behind user approval",
+      "Extended the ATHENA and TARA AI agents with tool calling, including Twilio phone calls behind user approval",
       "Shipped the invitation campaign site end to end in 11 languages with bot protection",
       "Hardened security across OAuth, invites and Google sign-in; added a Playwright E2E job to CI",
     ],
