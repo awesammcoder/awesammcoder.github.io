@@ -9,7 +9,7 @@ export default function Experience() {
             <span className="eyebrow">Experience</span>
             <h2>Where I've worked</h2>
           </div>
-          <p>Product companies, agencies and in-house IT teams in the Philippines, Cambodia, Thailand and the US.</p>
+          <p>Product companies, agencies and in-house IT teams in the Philippines, Cambodia, Thailand, the US and Australia.</p>
         </div>
         <div className="timeline">
           {WORK_EXPERIENCE.map(j => (

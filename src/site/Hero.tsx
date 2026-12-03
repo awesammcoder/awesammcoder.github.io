@@ -38,7 +38,7 @@ export default function Hero() {
         <div className="stats">
           <div><b>{PERSONAL_INFO.yearsOfExperience}+</b><span>years shipping production software</span></div>
           <div><b>{shipped}+</b><span>projects in this portfolio</span></div>
-          <div><b>4</b><span>countries: PH, KH, TH and US teams</span></div>
+          <div><b>5</b><span>countries: PH, KH, TH, US and AU teams</span></div>
           <div><b>24/7</b><span>systems built for live operations</span></div>
         </div>
 

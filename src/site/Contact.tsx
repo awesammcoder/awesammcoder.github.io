@@ -43,7 +43,7 @@ export default function Contact() {
               <a href={CALENDLY.url} target="_blank" rel="noreferrer">📅 Book a 30-min call on Calendly</a>
               <a href={`mailto:${PERSONAL_INFO.email}`}>✉ {PERSONAL_INFO.email}</a>
               <a href={SOCIAL_LINKS.linkedin.url} target="_blank" rel="noreferrer">in linkedin.com/in/{SOCIAL_LINKS.linkedin.username}</a>
-              <span>📍 {PERSONAL_INFO.location}: remote, overlapping US, EU & APAC hours</span>
+              <span>📍 {PERSONAL_INFO.location}: remote, overlapping US, EU, Australia & APAC hours</span>
             </div>
           </div>
           <form className="form" onSubmit={submit} noValidate>
