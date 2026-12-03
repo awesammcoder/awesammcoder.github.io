@@ -3,16 +3,16 @@ import type { ContentOverlay } from "./content.types";
 // 简体中文：src/data/work.ts 与 WORK_EXPERIENCE 的翻译。缺失的字段回退到英文。
 export const CONTENT_ZH: ContentOverlay = {
   cases: {
-    "ai-operating-system": {
-      "title": "面向生活与事业的 AI 操作系统",
-      "tagline": "拥有个人助手和企业助手的智能体 AI 平台，覆盖网页与移动端。我负责开发功能、智能体工具以及多语言注册流程。",
-      "client": "AI 人生规划初创公司",
+    lifeos: {
+      "title": "Venturis13 LifeOS：面向生活与事业的 AI 操作系统",
+      "tagline": "拥有 ATHENA 和 TARA 两个助手的智能体 AI 平台，覆盖网页与移动端。我负责开发功能、智能体工具以及多语言注册流程。",
+      "client": "Venturis 13",
       "industry": "AI · 效率工具",
       "role": "分布式团队中的全栈开发者",
-      "summary": "一套 AI 操作系统，用于规划、跟踪并执行个人与企业的目标、预算、任务和日程。两个智能体——一个负责个人生活，一个负责企业——在用户的数据和已连接账户上运行智能体式的工具调用循环。",
-      "problem": "创业者和忙碌的专业人士需要在众多应用之间处理目标、资金、日程、文档和公司事务。该平台将它们集中到一处，并让 AI 智能体安全地代为执行。",
+      "summary": "LifeOS 是一套 AI 操作系统，用于规划、跟踪并执行个人与企业的目标、预算、任务和日程。两个智能体——负责个人生活的 ATHENA 和负责企业的 TARA——在用户的数据和已连接账户上运行智能体式的工具调用循环。",
+      "problem": "创业者和忙碌的专业人士需要在众多应用之间处理目标、资金、日程、文档和公司事务。LifeOS 将它们集中到一处，并让 AI 智能体安全地代为执行。",
       "built": [
-        "为两个 AI 智能体扩展工具调用能力，包括在用户批准后通过 Twilio 拨打电话",
+        "为 ATHENA 和 TARA 智能体扩展工具调用能力，包括在用户批准后通过 Twilio 拨打电话",
         "Gmail、日历和 Drive 自动化，以及基于 pgvector 的用户上传文档语义搜索",
         "端到端完成邀请活动网站：注册、邮箱验证、推荐分享以及 11 种语言的登录界面，并接入 Cloudflare Turnstile 防机器人保护",
         "安全加固：为集成连接加入签名的 OAuth state、堵住接受邀请时的账户接管漏洞、Google 登录时校验已验证邮箱、移除令牌日志",
@@ -26,8 +26,15 @@ export const CONTENT_ZH: ContentOverlay = {
         "TypeScript Turborepo 单体仓库：Hono API、Next.js 16 / React 19 网页应用、Expo 移动应用、PostgreSQL + Prisma",
         "计划 → 评审 → CI 把关合并的工作流程；我提交了 380 多次代码"
       ],
-      "captions": ["架构概览：网页端、移动端与注册流程，API，两个带审批环节的 AI 智能体，以及数据库"],
-      "note": "这是私有产品，因此这里展示架构图而非截图。可在通话中讲解其架构。"
+      "captions": [
+        "公开网站上的产品导览：TARA 迎接用户的仪表盘",
+        "我开发的登录界面，自动本地化（此处为菲律宾语），共支持 11 种语言",
+        "同一登录界面在手机上的中文版",
+        "公开网站：AI 引擎的预测、执行与身份三层",
+        "LifeOS 公开网站",
+        "架构概览：网页端、移动端与注册流程，API，带审批环节的 ATHENA 与 TARA，以及数据库"
+      ],
+      "note": "界面截图来自线上公开网站和登录页，未显示任何用户数据。"
     },
     "devstudiolabs-invitations": {
       title: "DevStudioLabs：配备 AI 设计师的动态邀请函网站",
@@ -617,11 +624,11 @@ export const CONTENT_ZH: ContentOverlay = {
     "html5-element-locker": "还原客户端对 HTML 属性的篡改",
   },
   experience: {
-    "AI life-planning startup": {
+    "LifeOS by Venturis 13": {
       "title": "全栈开发者",
       "description": "AI 智能体、TypeScript 单体仓库（Hono、Next.js 16、Expo）、PostgreSQL + Prisma、pgvector、Twilio、Stripe",
       "highlights": [
-        "为平台的两个 AI 智能体扩展工具调用，包括经用户批准后的 Twilio 电话呼叫",
+        "为 ATHENA 和 TARA AI 智能体扩展工具调用，包括经用户批准后的 Twilio 电话呼叫",
         "端到端交付支持 11 种语言并带防机器人保护的邀请活动网站",
         "加固 OAuth、邀请流程和 Google 登录的安全性；在 CI 中加入 Playwright 端到端测试任务"
       ]

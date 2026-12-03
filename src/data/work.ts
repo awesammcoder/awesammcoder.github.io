@@ -26,6 +26,7 @@ const s = (key: string, caption: string, mobile = false): Shot => ({ src: img(ke
 const GH = "https://github.com/awesammcoder/";
 
 export const CLIENTS = [
+  "Venturis 13",
   "Lihao International",
   "Laguna International Hotel",
   "1001 Technology Solutions",
@@ -95,21 +96,21 @@ export const CASE_STUDIES: CaseStudy[] = [
     repos: [{ name: "chat-pilot", private: true }],
   },
   {
-    slug: "ai-operating-system",
-    title: "AI Operating System for Life & Business",
-    tagline: "Agentic AI platform with a personal assistant and a business assistant on web and mobile. I build features, agent tools and the multilingual sign-up funnel.",
-    client: "AI life-planning startup",
+    slug: "lifeos",
+    title: "Venturis13 LifeOS: AI Operating System for Life & Ventures",
+    tagline: "Agentic AI platform with two assistants, ATHENA and TARA, on web and mobile. I build features, agent tools and the multilingual sign-up funnel.",
+    client: "Venturis 13",
     industry: "AI · Productivity",
     categories: ["ai", "web", "mobile"],
     years: "2026",
     role: "Full-stack developer in a distributed team",
     featured: true,
     summary:
-      "An AI operating system that plans, tracks and executes personal and business goals, budgets, tasks and calendars. Two agents, one for personal life and one for companies, run an agentic tool-calling loop over the user's data and connected accounts.",
+      "LifeOS is an AI operating system that plans, tracks and executes personal and business goals, budgets, tasks and calendars. Two agents, ATHENA for personal life and TARA for companies, run an agentic tool-calling loop over the user's data and connected accounts.",
     problem:
-      "Founders and busy professionals juggle goals, money, calendars, documents and companies across many apps. The platform brings them into one place and lets AI agents act on them safely.",
+      "Founders and busy professionals juggle goals, money, calendars, documents and companies across many apps. LifeOS brings them into one place and lets AI agents act on them safely.",
     built: [
-      "Extended both AI agents with tool calling, including phone calls placed through Twilio behind user approval",
+      "Extended the ATHENA and TARA agents with tool calling, including phone calls placed through Twilio behind user approval",
       "Gmail, Calendar and Drive automations, plus pgvector semantic search over users' uploaded documents",
       "The invitation campaign site end to end: registration, email verification, referral sharing and sign-in screens in 11 languages with Cloudflare Turnstile bot protection",
       "Security hardening: signed OAuth state on integrations, closed invite-acceptance account-takeover paths, verified-email checks on Google sign-in, removed token logging",
@@ -124,8 +125,17 @@ export const CASE_STUDIES: CaseStudy[] = [
       "Plan → review → CI-gated merge workflow; 380+ commits from me",
     ],
     stack: ["TypeScript", "Hono", "Next.js 16", "React 19", "Expo", "PostgreSQL", "Prisma", "pgvector", "Claude API", "OpenAI", "Twilio", "Stripe", "Playwright"],
-    shots: [s("ai-operating-system-diagram", "Architecture overview: web, mobile and sign-up clients, the API, two AI agents with an approval gate, and the database")],
-    note: "Private product, so this is a diagram rather than screenshots. Happy to walk through the architecture on a call.",
+    shots: [
+      s("lifeos-features", "Product tour on the public site: the dashboard where TARA greets the user"),
+      s("lifeos-signin-en", "Sign-in screen I built, auto-localized (Filipino shown), one of 11 languages"),
+      s("lifeos-signin-zh-m", "The same sign-in screen in Chinese on a phone", true),
+      s("lifeos-ai-engine", "Public site: the AI engine's prediction, execution and identity layers"),
+      s("lifeos-main-d", "LifeOS public site"),
+      s("ai-operating-system-diagram", "Architecture overview: web, mobile and sign-up clients, the API, ATHENA and TARA with an approval gate, and the database"),
+    ],
+    repos: [{ name: "venturis13/lifeOS", private: true }],
+    links: [{ label: "venturis13lifeos.com", url: "https://venturis13lifeos.com" }],
+    note: "Screens come from the live public site and sign-in page. No user data is shown.",
   },
   {
     slug: "casino-management-system",
