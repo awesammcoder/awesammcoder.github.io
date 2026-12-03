@@ -46,6 +46,7 @@ export const en = {
         title: "Agentic workflows",
         why: "Models that take actions (triage, review, run playbooks), not just chat.",
         proofs: [
+          { text: "LifeOS: ATHENA and TARA agents with tool calling over goals, budgets, calendars and documents", slug: "lifeos" },
           { text: "chat-pilot: an agent desk that triages GitHub, Slack and WhatsApp and runs Claude Code playbooks", slug: "chat-pilot" },
           { text: "voice-claude: Claude Agent SDK assistant with custom tools and parallel helper agents", slug: "voice-claude" },
           { text: "How It Works Studio: multi-agent pipeline that plans, builds and renders 3D explainer videos", slug: "how-it-works-studio" },
@@ -65,6 +66,7 @@ export const en = {
         title: "Human-in-the-loop & safety in code",
         why: "Businesses need AI that can't act without approval, with an audit trail.",
         proofs: [
+          { text: "LifeOS: phone calls placed through Twilio only after the user approves", slug: "lifeos" },
           { text: "Approvals queue tied to the exact commit SHA, dry-run and pause switches", slug: "chat-pilot" },
           { text: "Prepare → confirm tokens that expire, so nothing is sent without an explicit yes", slug: "mcp-hub" },
           { text: "Voice-confirmed writes through a PreToolUse hook", slug: "voice-claude" },
@@ -75,6 +77,7 @@ export const en = {
         title: "AI features inside real products",
         why: "Users expect AI built into the workflow, not bolted on.",
         proofs: [
+          { text: "Semantic search over users' uploaded documents with pgvector in LifeOS", slug: "lifeos" },
           { text: "AI editor that interviews the user and designs an invitation website", slug: "devstudiolabs-invitations" },
           { text: "Screenshot-to-song import using Claude vision", slug: "easychords" },
           { text: "Semantic email routing that replaces brittle filter rules", slug: "aifilter" },

@@ -47,6 +47,7 @@ export const fr: Dict = {
         title: "Workflows agentiques",
         why: "Des modèles qui agissent (tri, revue, exécution de playbooks), pas seulement qui discutent.",
         proofs: [
+          { text: "LifeOS : agents ATHENA et TARA avec appels d\'outils sur les objectifs, budgets, agendas et documents", slug: "lifeos" },
           { text: "chat-pilot : un poste de pilotage d'agents qui trie GitHub, Slack et WhatsApp et exécute des playbooks Claude Code", slug: "chat-pilot" },
           { text: "voice-claude : assistant basé sur le Claude Agent SDK, avec outils sur mesure et agents auxiliaires en parallèle", slug: "voice-claude" },
           { text: "How It Works Studio : pipeline multi-agents qui planifie, construit et rend des vidéos explicatives en 3D", slug: "how-it-works-studio" },
@@ -66,6 +67,7 @@ export const fr: Dict = {
         title: "Humain dans la boucle & sécurité dans le code",
         why: "Les entreprises ont besoin d'une IA qui ne peut pas agir sans validation, avec une piste d'audit.",
         proofs: [
+          { text: "LifeOS : appels téléphoniques via Twilio passés uniquement après l\'approbation de l\'utilisateur", slug: "lifeos" },
           { text: "File d'approbations liée au SHA exact du commit, interrupteurs de simulation (dry-run) et de pause", slug: "chat-pilot" },
           { text: "Jetons préparer → confirmer qui expirent : rien n'est envoyé sans un oui explicite", slug: "mcp-hub" },
           { text: "Écritures confirmées à la voix via un hook PreToolUse", slug: "voice-claude" },
@@ -76,6 +78,7 @@ export const fr: Dict = {
         title: "Des fonctionnalités IA dans de vrais produits",
         why: "Les utilisateurs attendent une IA intégrée au parcours, pas plaquée dessus.",
         proofs: [
+          { text: "Recherche sémantique dans les documents des utilisateurs avec pgvector dans LifeOS", slug: "lifeos" },
           { text: "Éditeur IA qui interroge l'utilisateur et conçoit un site d'invitation", slug: "devstudiolabs-invitations" },
           { text: "Import de chansons à partir de captures d'écran grâce à la vision de Claude", slug: "easychords" },
           { text: "Routage sémantique des e-mails qui remplace des règles de filtrage fragiles", slug: "aifilter" },

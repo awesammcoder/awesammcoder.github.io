@@ -3,6 +3,38 @@ import type { ContentOverlay } from "./content.types";
 // French text for case studies, archive and work experience. Missing fields fall back to English.
 export const CONTENT_FR: ContentOverlay = {
   cases: {
+    lifeos: {
+      "title": "Venturis13 LifeOS : système d'exploitation IA pour la vie et les entreprises",
+      "tagline": "Plateforme d'IA agentique avec deux assistants, ATHENA et TARA, sur le web et le mobile. Je développe des fonctionnalités, les outils des agents et le parcours d'inscription multilingue.",
+      "client": "Venturis 13",
+      "industry": "IA · Productivité",
+      "role": "Développeur full-stack au sein d'une équipe distribuée",
+      "summary": "LifeOS est un système d'exploitation IA qui planifie, suit et exécute les objectifs, budgets, tâches et agendas personnels et professionnels. Deux agents, ATHENA pour la vie personnelle et TARA pour les entreprises, exécutent une boucle agentique d'appels d'outils sur les données et les comptes connectés de l'utilisateur.",
+      "problem": "Les fondateurs et les professionnels très occupés jonglent entre objectifs, finances, agendas, documents et entreprises répartis dans de nombreuses applications. LifeOS les réunit en un seul endroit et permet à des agents IA d'agir dessus en toute sécurité.",
+      "built": [
+        "Extension des agents ATHENA et TARA avec des appels d'outils, dont des appels téléphoniques passés via Twilio après approbation de l'utilisateur",
+        "Automatisations Gmail, Agenda et Drive, ainsi qu'une recherche sémantique pgvector dans les documents importés par les utilisateurs",
+        "Le site de la campagne d'invitation de bout en bout : inscription, vérification de l'e-mail, partage de parrainage et écrans de connexion en 11 langues avec protection anti-bot Cloudflare Turnstile",
+        "Renforcement de la sécurité : état OAuth signé sur les intégrations, fermeture de failles de prise de contrôle de compte lors de l'acceptation d'invitations, vérification de l'e-mail pour la connexion Google, suppression de la journalisation des jetons",
+        "Facturation Stripe et modifications des formules d'abonnement",
+        "Une tâche de tests de bout en bout Playwright dans CircleCI"
+      ],
+      "highlights": [
+        "Couche LLM indépendante du fournisseur (Anthropic + OpenAI) avec une boucle agentique d'appels d'outils",
+        "Actions réelles (appels téléphoniques, e-mail, agenda) soumises à l'approbation explicite de l'utilisateur",
+        "Recherche dans les documents des utilisateurs avec pgvector",
+        "Monorepo Turborepo en TypeScript : API Hono, application web Next.js 16 / React 19, application mobile Expo, PostgreSQL + Prisma",
+        "Processus plan → revue → fusion conditionnée à la CI ; plus de 380 commits de ma part"
+      ],
+      "captions": [
+        "Visite du produit sur le site public : le tableau de bord où TARA accueille l'utilisateur",
+        "Écran de connexion que j'ai développé, localisé automatiquement (ici en filipino), l'une des 11 langues",
+        "Le même écran de connexion en chinois sur un téléphone",
+        "Site public : les couches de prédiction, d'exécution et d'identité du moteur IA",
+        "Site public de LifeOS"
+      ],
+      "note": "Les écrans proviennent du site public en ligne et de la page de connexion. Aucune donnée utilisateur n'est affichée."
+    },
     "devstudiolabs-invitations": {
       title: "DevStudioLabs : sites d'invitation animés avec un designer IA",
       tagline: "Des sites d'invitation animés avec RSVP, listes d'invités et un éditeur IA, sur l'edge Cloudflare.",
@@ -653,6 +685,15 @@ export const CONTENT_FR: ContentOverlay = {
     "html5-element-locker": "Annule les modifications des attributs HTML effectuées côté client",
   },
   experience: {
+    "LifeOS by Venturis 13": {
+      "title": "Développeur full-stack (projet parallèle)",
+      "description": "Agents IA, monorepo TypeScript (Hono, Next.js 16, Expo), PostgreSQL + Prisma, pgvector, Twilio, Stripe",
+      "highlights": [
+        "Extension des agents IA ATHENA et TARA avec des appels d'outils, dont des appels téléphoniques Twilio soumis à l'approbation de l'utilisateur",
+        "Livraison de bout en bout du site de la campagne d'invitation en 11 langues avec protection anti-bot",
+        "Renforcement de la sécurité sur OAuth, les invitations et la connexion Google ; ajout d'une tâche E2E Playwright à la CI"
+      ]
+    },
     "Studio Corsair": {
       title: "Développeur JavaScript full-stack",
       description: "React, Next.js, Node.js, intégration IA (Claude, ChatGPT), WebSockets, BullMQ, CI/CD GitHub Actions",

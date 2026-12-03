@@ -47,6 +47,7 @@ export const zh: Dict = {
         title: "智能体工作流",
         why: "模型不只是聊天，而是执行操作（分诊、审查、运行预设流程）。",
         proofs: [
+          { text: "LifeOS：ATHENA 与 TARA 智能体，可通过工具调用处理目标、预算、日历和文档", slug: "lifeos" },
           { text: "chat-pilot：一个智能体工作台，分诊 GitHub、Slack 和 WhatsApp 消息，并运行 Claude Code 预设流程", slug: "chat-pilot" },
           { text: "voice-claude：基于 Claude Agent SDK 的助手，配备自定义工具和并行辅助智能体", slug: "voice-claude" },
           { text: "How It Works Studio：多智能体流水线，负责策划、搭建并渲染 3D 科普视频", slug: "how-it-works-studio" },
@@ -66,6 +67,7 @@ export const zh: Dict = {
         title: "人工审批与代码级安全",
         why: "企业需要的 AI 必须经过审批才能行动，并留有审计记录。",
         proofs: [
+          { text: "LifeOS：经用户批准后才通过 Twilio 拨打电话", slug: "lifeos" },
           { text: "审批队列绑定到确切的提交 SHA，并提供演练（dry-run）和暂停开关", slug: "chat-pilot" },
           { text: "“准备 → 确认”流程使用会过期的令牌，未经明确同意，什么都不会发送", slug: "mcp-hub" },
           { text: "通过 PreToolUse 钩子以语音确认写入操作", slug: "voice-claude" },
@@ -76,6 +78,7 @@ export const zh: Dict = {
         title: "嵌入真实产品的 AI 功能",
         why: "用户期望 AI 融入工作流程，而不是生硬地外挂上去。",
         proofs: [
+          { text: "LifeOS 中基于 pgvector 的用户文档语义搜索", slug: "lifeos" },
           { text: "AI 编辑器：先向用户提问，再设计出邀请函网站", slug: "devstudiolabs-invitations" },
           { text: "借助 Claude 视觉能力，从截图导入歌曲", slug: "easychords" },
           { text: "语义化邮件路由，取代脆弱的过滤规则", slug: "aifilter" },
