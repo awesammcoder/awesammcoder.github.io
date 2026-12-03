@@ -77,7 +77,16 @@ export const RESUME = {
 // Calendly Booking
 export const CALENDLY = {
   url: "https://calendly.com/awesammcoder/work-opportunities",
+  // Business-owner CTAs. Swap for the 15-min "Project chat — Devstudiolabs" event once it exists.
+  businessUrl: "https://calendly.com/awesammcoder/work-opportunities",
 };
+
+// Fixed-price packages for small businesses (USD). Names and contents are in src/i18n (business.packages).
+export const PACKAGES = [
+  { id: "quickFix", price: 400 },
+  { id: "assistant", price: 1200, popular: true },
+  { id: "booking", price: 1800 },
+] as const;
 
 // Contact Form
 export const CONTACT_FORM = {
@@ -90,11 +99,11 @@ export const WORK_EXPERIENCE = [
     year: "2026",
     date: "January 2026 - Present",
     title: "Full Stack Developer",
-    company: "LifeOS by Venturis 13",
+    company: "AI life-planning startup",
     location: "Remote",
     description: "AI agents, TypeScript monorepo (Hono, Next.js 16, Expo), PostgreSQL + Prisma, pgvector, Twilio, Stripe",
     highlights: [
-      "Extended the ATHENA and TARA AI agents with tool calling, including Twilio phone calls behind user approval",
+      "Extended the platform's two AI agents with tool calling, including Twilio phone calls behind user approval",
       "Shipped the invitation campaign site end to end in 11 languages with bot protection",
       "Hardened security across OAuth, invites and Google sign-in; added a Playwright E2E job to CI",
     ],

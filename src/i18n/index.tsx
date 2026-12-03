@@ -1,4 +1,4 @@
-import { createContext, ReactNode, useContext, useEffect, useMemo, useState } from "react";
+import { createContext, ReactNode, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { en, Dict } from "./en";
 import { fr } from "./fr";
 import { zh } from "./zh";
@@ -34,9 +34,19 @@ type Ctx = { lang: Lang; setLang: (l: Lang) => void; t: Dict };
 const LangContext = createContext<Ctx>({ lang: "en", setLang: () => {}, t: en });
 
 export function LangProvider({ children }: { children: ReactNode }) {
-  const [lang, setLang] = useState<Lang>(initialLang);
+  // English for the server render and the first client render (matches the
+  // prerendered HTML); the visitor's language is applied right after mount.
+  const [lang, setLang] = useState<Lang>("en");
+  const loaded = useRef(false);
   useEffect(() => {
-    try { localStorage.setItem("lang", lang); } catch { /* storage blocked */ }
+    const l = initialLang();
+    if (l !== "en") setLang(l);
+  }, []);
+  useEffect(() => {
+    if (loaded.current) {
+      try { localStorage.setItem("lang", lang); } catch { /* storage blocked */ }
+    }
+    loaded.current = true;
     document.documentElement.lang = LANGS.find(l => l.code === lang)!.html;
     document.title = DICTS[lang].meta.title;
   }, [lang]);

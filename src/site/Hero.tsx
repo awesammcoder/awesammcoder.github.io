@@ -22,7 +22,6 @@ export default function Hero() {
             </div>
             <div className="socials">
               <a href={SOCIAL_LINKS.github.url} target="_blank" rel="noreferrer">GitHub</a>
-              <a href={SOCIAL_LINKS.linkedin.url} target="_blank" rel="noreferrer">LinkedIn</a>
               <a href={`mailto:${PERSONAL_INFO.email}`}>{PERSONAL_INFO.email}</a>
             </div>
           </div>

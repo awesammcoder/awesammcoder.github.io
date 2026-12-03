@@ -323,3 +323,38 @@
   .lang-switch button { padding: 0 7px; font-size: 0.74rem; }
   .nav .wrap > div:last-child { gap: 6px !important; }
 }
+
+// ---------- Small business ----------
+.business { background: radial-gradient(1100px 480px at 85% 0%, color-mix(in srgb, var(--accent-2) 12%, transparent), transparent); }
+.offers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+@media (max-width: 900px) { .offers { grid-template-columns: 1fr; } }
+.how { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 28px; padding: 18px 22px; border-radius: var(--radius); border: 1px dashed var(--line-strong); }
+.how-title { color: var(--text-3); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 600; }
+.how ol { list-style: none; display: flex; flex-wrap: wrap; gap: 10px 22px; margin: 0; padding: 0; }
+.how li { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+.how li b { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; font-size: 0.78rem; background: var(--accent); color: var(--accent-ink); }
+.industry-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.industry-links .chip { font-size: 0.88rem; padding: 6px 12px; }
+.industry-links .chip:hover { border-color: var(--accent); color: var(--text); }
+.packages { margin-top: 56px; }
+.packages-title { font-size: clamp(1.5rem, 3vw, 2rem); margin: 8px 0 24px; }
+.package-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; align-items: stretch; }
+@media (max-width: 900px) { .package-grid { grid-template-columns: 1fr; } }
+.package { position: relative; display: flex; flex-direction: column; gap: 8px; padding: 26px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); }
+.package.hot { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent), var(--shadow); }
+.package .badge { position: absolute; top: -11px; left: 22px; padding: 3px 10px; border-radius: 999px; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; background: linear-gradient(90deg, var(--accent), var(--accent-2)); color: var(--accent-ink); }
+.package h4 { font-size: 1.15rem; }
+.package .price { font-family: var(--font-display); font-size: 1.9rem; font-weight: 700; }
+.package .terms { color: var(--text-3); font-size: 0.88rem; }
+.package ul { margin: 8px 0 16px; padding-left: 18px; color: var(--text-2); font-size: 0.93rem; display: grid; gap: 6px; flex: 1; }
+.package .btn { justify-content: center; }
+.price-note { color: var(--text-3); font-size: 0.85rem; margin-top: 14px; }
+.biz-cta { margin-top: 40px; padding: 32px; border-radius: 20px; text-align: center; background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 22%, var(--surface)), var(--surface)); border: 1px solid var(--line-strong); }
+.biz-cta h3 { font-size: clamp(1.3rem, 2.6vw, 1.8rem); }
+.biz-cta .ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 20px; }
+.biz-cta .trust { color: var(--text-2); font-size: 0.9rem; margin-top: 16px; }
+.industry .examples-title { font-size: 1.4rem; margin: 48px 0 18px; }
+@media (max-width: 600px) { .biz-cta { padding: 24px 16px; } .how { padding: 16px; } }
+
+// Sticky nav is 68px tall: keep #section jumps from hiding headings under it.
+.section, .packages { scroll-margin-top: 72px; }

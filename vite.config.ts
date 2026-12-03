@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
-export default defineConfig({
+export default defineConfig(({ isSsrBuild }) => ({
   plugins: [react()],
   // Served from the domain root (devstudiolabs.com), not a repo subpath.
   base: '/',
@@ -24,9 +24,11 @@ export default defineConfig({
     // inbound link or cached reference to /static/... still resolves.
     assetsDir: 'static',
     sourcemap: false,
+    // The SSR bundle only feeds scripts/prerender.mjs; it needs no copy of public/.
+    copyPublicDir: !isSsrBuild,
   },
   server: {
     port: 3000,
     open: false,
   },
-});
+}));

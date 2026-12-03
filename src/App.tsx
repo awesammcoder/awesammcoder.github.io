@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useHashRoute } from "./hooks/useHashRoute";
 import Nav from "./site/Nav";
 import Hero from "./site/Hero";
@@ -10,27 +10,39 @@ import Experience from "./site/Experience";
 import Testimonial from "./site/Testimonial";
 import Contact from "./site/Contact";
 import CaseStudyPage from "./site/CaseStudyPage";
+import SmallBusiness from "./site/SmallBusiness";
+import IndustryPage from "./site/IndustryPage";
 import { PERSONAL_INFO } from "./constants/config";
 import "./assets/styles/site.scss";
 import { LangProvider, useLang } from "./i18n";
 
 type Mode = "dark" | "light";
 
-const initialMode = (): Mode => {
+const savedMode = (): Mode | null => {
   try {
     const saved = localStorage.getItem("theme");
     if (saved === "dark" || saved === "light") return saved;
   } catch { /* storage blocked */ }
-  return "dark";
+  return null;
 };
 
 function Shell() {
   const { t } = useLang();
-  const [mode, setMode] = useState<Mode>(initialMode);
+  // "dark" for the server render and first client render; the saved theme is applied after mount.
+  const [mode, setMode] = useState<Mode>("dark");
+  const loaded = useRef(false);
   const route = useHashRoute();
 
   useEffect(() => {
-    try { localStorage.setItem("theme", mode); } catch { /* storage blocked */ }
+    const saved = savedMode();
+    if (saved && saved !== "dark") setMode(saved);
+  }, []);
+
+  useEffect(() => {
+    if (loaded.current) {
+      try { localStorage.setItem("theme", mode); } catch { /* storage blocked */ }
+    }
+    loaded.current = true;
     document.body.style.background = mode === "dark" ? "#0b0d12" : "#f7f7fa";
   }, [mode]);
 
@@ -48,9 +60,12 @@ function Shell() {
       <main>
         {route.page === "work" ? (
           <CaseStudyPage slug={route.slug} />
+        ) : route.page === "for" ? (
+          <IndustryPage industry={route.industry} />
         ) : (
           <>
             <Hero />
+            <SmallBusiness />
             <AiFocus />
             <Services />
             <Work />

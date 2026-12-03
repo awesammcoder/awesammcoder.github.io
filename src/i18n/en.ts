@@ -6,6 +6,7 @@ export const en = {
     caseTitle: "{title} · Case study · Sammuel Apa",
   },
   nav: {
+    business: "For business",
     ai: "AI",
     services: "Services",
     work: "Work",
@@ -34,6 +35,98 @@ export const en = {
     statCountries: "countries: PH, KH, TH, US and AU teams",
     workedWith: "Worked with",
   },
+  business: {
+    eyebrow: "For small businesses",
+    title: "Stop losing enquiries after hours.",
+    intro:
+      "I set up AI assistants, online booking and quote tools for small businesses in the US and Australia, so every enquiry gets an instant answer and lands in your calendar or inbox. Built and live in about a week.",
+    offers: [
+      {
+        ico: "✦",
+        title: "AI enquiry assistant",
+        text: "Answers questions about your services, prices and availability 24/7 from your own information, collects contact details, and hands hot leads to you by email or SMS.",
+      },
+      {
+        ico: "▦",
+        title: "Online booking & intake",
+        text: "Clients pick a time, fill in intake or quote details (photos included) and get an instant confirmation. Connects to Google or Outlook calendars, Calendly, and HealthEngine/Boulevard-style tools where possible.",
+      },
+      {
+        ico: "⚡",
+        title: "Workflow automation",
+        text: "Enquiries into your CRM (HubSpot etc.), auto-replies, invoice and QuickBooks syncing, reminders: the repetitive admin, done by software.",
+      },
+    ],
+    howTitle: "How it works",
+    steps: ["15-min call", "Fixed quote", "Live in ~7 days", "14 days of free tweaks"],
+    packagesEyebrow: "Fixed-price packages",
+    packagesTitle: "Pick a starting point",
+    packages: {
+      quickFix: {
+        name: "Quick Fix",
+        includes: ["Fix broken contact forms and buttons", "Add a booking link or quote form", "Auto-reply email so every enquiry gets an answer"],
+      },
+      assistant: {
+        name: "AI Enquiry Assistant",
+        includes: ["Assistant trained on your website and FAQs", "Lead capture: name, contact details and what they need", "Hand-off to you by email or SMS", "14 days of free tweaks"],
+      },
+      booking: {
+        name: "Booking + Automation",
+        includes: ["Online booking or intake flow", "Calendar or CRM integration", "Automatic confirmations and reminders", "14 days of free tweaks"],
+      },
+    },
+    popular: "Most popular",
+    from: "From {price}",
+    terms: "fixed price · ~7 days",
+    priceNote: "Prices in USD. Your price is fixed before any work starts.",
+    ctaTitle: "Want to see what this looks like for your business?",
+    ctaCall: "Book a free call",
+    ctaEmail: "Email {email}",
+    trust: "Working hours overlap with Australia; evening calls for US clients.",
+  },
+  industries: {
+    back: "← For small businesses",
+    examplesTitle: "What I'd build for you",
+    recommended: "Recommended package",
+    items: {
+      "real-estate": {
+        name: "Real estate agencies",
+        title: "Answer every property enquiry, even at 10pm.",
+        intro:
+          "Buyers, sellers and tenants enquire after hours and on weekends, and the first agent to reply usually gets the appointment. An AI assistant replies instantly, books inspections and passes you qualified leads.",
+        examples: [
+          { title: "24/7 listing enquiries", text: "Answers questions about listings, price guides and inspection times from your own data, then collects name, phone and budget." },
+          { title: "Inspection & showing booking", text: "Buyers pick an open-home or private inspection slot that syncs to your calendar, with automatic reminders." },
+          { title: "Appraisal requests", text: "Sellers request an appraisal with their property details, and you get a ready-to-call lead by email or SMS." },
+        ],
+        package: "assistant",
+      },
+      clinics: {
+        name: "Clinics & med spas",
+        title: "Fill your appointment book while the front desk is closed.",
+        intro:
+          "Patients look for answers and appointments in the evening. Give them instant replies and online intake, so your team starts the day with booked consults instead of voicemails.",
+        examples: [
+          { title: "New-patient intake", text: "Intake forms are completed online before the first visit and sent straight to your team." },
+          { title: "Consult booking", text: "Patients pick a time that fits your schedule, connected to your calendar or booking tool where possible." },
+          { title: "After-hours FAQs", text: "Fees, rebates, preparation instructions and directions are answered from your own information; anything clinical goes to your staff." },
+        ],
+        package: "booking",
+      },
+      trades: {
+        name: "Trades & home services",
+        title: "Turn missed calls into booked jobs.",
+        intro:
+          "When you're on the tools you can't answer the phone, and customers who can't reach you call the next business. Capture every enquiry and quote request automatically.",
+        examples: [
+          { title: "Quote requests with photos", text: "Customers describe the job and upload photos, so you can price it before the site visit." },
+          { title: "Site-visit booking", text: "Customers choose a time window that fits your schedule, with SMS or email reminders." },
+          { title: "Emergency triage", text: "Urgent jobs are flagged and sent to your phone straight away; routine ones wait in your inbox." },
+        ],
+        package: "booking",
+      },
+    } as Record<string, { name: string; title: string; intro: string; examples: { title: string; text: string }[]; package: string }>,
+  },
   ai: {
     eyebrow: "✦ AI engineering",
     title: "AI that does real work, safely, in production",
@@ -46,7 +139,7 @@ export const en = {
         title: "Agentic workflows",
         why: "Models that take actions (triage, review, run playbooks), not just chat.",
         proofs: [
-          { text: "LifeOS: ATHENA and TARA agents with tool calling over goals, budgets, calendars and documents", slug: "lifeos" },
+          { text: "AI life-planning platform: personal and business agents with tool calling over goals, budgets, calendars and documents", slug: "ai-operating-system" },
           { text: "chat-pilot: an agent desk that triages GitHub, Slack and WhatsApp and runs Claude Code playbooks", slug: "chat-pilot" },
           { text: "voice-claude: Claude Agent SDK assistant with custom tools and parallel helper agents", slug: "voice-claude" },
           { text: "How It Works Studio: multi-agent pipeline that plans, builds and renders 3D explainer videos", slug: "how-it-works-studio" },
@@ -66,7 +159,7 @@ export const en = {
         title: "Human-in-the-loop & safety in code",
         why: "Businesses need AI that can't act without approval, with an audit trail.",
         proofs: [
-          { text: "LifeOS: phone calls placed through Twilio only after the user approves", slug: "lifeos" },
+          { text: "AI life-planning platform: phone calls placed through Twilio only after the user approves", slug: "ai-operating-system" },
           { text: "Approvals queue tied to the exact commit SHA, dry-run and pause switches", slug: "chat-pilot" },
           { text: "Prepare → confirm tokens that expire, so nothing is sent without an explicit yes", slug: "mcp-hub" },
           { text: "Voice-confirmed writes through a PreToolUse hook", slug: "voice-claude" },
@@ -77,7 +170,7 @@ export const en = {
         title: "AI features inside real products",
         why: "Users expect AI built into the workflow, not bolted on.",
         proofs: [
-          { text: "Semantic search over users' uploaded documents with pgvector in LifeOS", slug: "lifeos" },
+          { text: "Semantic search over users' uploaded documents with pgvector", slug: "ai-operating-system" },
           { text: "AI editor that interviews the user and designs an invitation website", slug: "devstudiolabs-invitations" },
           { text: "Screenshot-to-song import using Claude vision", slug: "easychords" },
           { text: "Semantic email routing that replaces brittle filter rules", slug: "aifilter" },
