@@ -14,7 +14,7 @@ export default function Experience() {
         <div className="timeline">
           {WORK_EXPERIENCE.map(j => (
             <div className="job" key={j.company + j.date}>
-              <div className="when">{j.date}<br />{j.location}</div>
+              <div className="when">{j.location}</div>
               <div>
                 <h3>{j.title} <span className="co">· {j.company}</span></h3>
                 <p>{j.description}</p>

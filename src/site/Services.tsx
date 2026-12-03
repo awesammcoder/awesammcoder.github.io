@@ -1,5 +1,11 @@
 const SERVICES = [
   {
+    ico: "✦",
+    title: "AI agents & integration",
+    text: "Claude and OpenAI working inside your product and operations: agents that take actions, AI features users rely on, and the guardrails that keep them safe and affordable.",
+    items: ["Claude API, Agent SDK & OpenAI", "MCP servers & tool use", "Approvals, evals & cost control"],
+  },
+  {
     ico: "⚡",
     title: "Real-time systems",
     text: "Live dashboards, scoreboards, chat and notifications that update in milliseconds and recover on their own when the network drops.",
@@ -15,13 +21,7 @@ const SERVICES = [
     ico: "◱",
     title: "Web & mobile apps",
     text: "Fast, installable apps for customers and staff, including offline-first PWAs that keep working with no signal.",
-    items: ["React, Next.js, Vue", "PWA, Ionic, React Native", "Electron desktop & kiosks"],
-  },
-  {
-    ico: "✦",
-    title: "AI integration & automation",
-    text: "Claude and OpenAI features that do useful work: agents, document and email triage, AI editors and workflow automation.",
-    items: ["Claude API & Agent SDK", "MCP servers & tools", "Chrome extensions"],
+    items: ["React, Next.js, Vue", "PWA, Ionic, React Native", "Chrome extensions & Electron"],
   },
 ];
 

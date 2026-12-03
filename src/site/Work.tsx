@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import { CASE_STUDIES } from "../data/work";
 import { CATEGORY_LABELS, Category, CaseStudy } from "../data/types";
 
-const FILTERS: ("all" | Category)[] = ["all", "casino", "fintech", "realtime", "web", "ai", "mobile"];
+const FILTERS: ("all" | Category)[] = ["all", "ai", "casino", "fintech", "realtime", "web", "mobile"];
 
 function Feature({ c }: { c: CaseStudy }) {
   const shot = c.shots[0];
@@ -27,8 +27,8 @@ function Card({ c }: { c: CaseStudy }) {
   const shot = c.shots[0];
   return (
     <a className="card" href={`#/work/${c.slug}`}>
-      <div className={`thumb${shot?.mobile ? " phone" : ""}`}>
-        {shot && <img src={shot.src} alt={shot.caption} loading="lazy" />}
+      <div className={`thumb${shot?.mobile ? " phone" : ""}${shot ? "" : " noimg"}`}>
+        {shot ? <img src={shot.src} alt={shot.caption} loading="lazy" /> : <span aria-hidden>{c.stack[0]}</span>}
       </div>
       <div className="body">
         <div className="meta">{c.client} · {c.years}</div>

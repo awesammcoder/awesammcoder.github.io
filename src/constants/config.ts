@@ -38,9 +38,9 @@ const completedYearsSince = (start: Date): number => {
 // Personal Information
 export const PERSONAL_INFO = {
   name: "Sammuel Apa",
-  title: "Full Stack JavaScript Developer",
+  title: "AI Integration Engineer & Full-Stack Developer",
   subtitle: "AI Integration Specialist | Real-Time Application Expert",
-  email: "awesammcoder@gmail.com",
+  email: "samm@devstudiolabs.com",
   // Region only — no phone number and no street address is published.
   location: "Pampanga, Philippines",
   profileImage: imgAwesammcoder,

@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { PERSONAL_INFO, RESUME } from "../constants/config";
 
 const LINKS: [string, string][] = [
+  ["AI", "#ai"],
   ["Services", "#services"],
   ["Work", "#work"],
   ["Experience", "#experience"],

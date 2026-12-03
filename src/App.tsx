@@ -3,6 +3,7 @@ import { useHashRoute } from "./hooks/useHashRoute";
 import Nav from "./site/Nav";
 import Hero from "./site/Hero";
 import Services from "./site/Services";
+import AiFocus from "./site/AiFocus";
 import Work from "./site/Work";
 import Archive from "./site/Archive";
 import Experience from "./site/Experience";
@@ -48,6 +49,7 @@ function App() {
         ) : (
           <>
             <Hero />
+            <AiFocus />
             <Services />
             <Work />
             <Testimonial />

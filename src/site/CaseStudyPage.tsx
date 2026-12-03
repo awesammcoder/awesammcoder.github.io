@@ -12,7 +12,7 @@ export default function CaseStudyPage({ slug }: { slug: string }) {
   useEffect(() => {
     window.scrollTo(0, 0);
     if (c) document.title = `${c.title} · Case study · Sammuel Apa`;
-    return () => { document.title = "Sammuel Apa · Full-Stack Developer for Real-Time & Business Systems"; };
+    return () => { document.title = "Sammuel Apa · AI Integration Engineer & Full-Stack Developer"; };
   }, [c]);
 
   if (!c) {
