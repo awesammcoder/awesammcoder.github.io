@@ -12,7 +12,7 @@ function Feature({ c }: { c: CaseStudy }) {
         {shot && <img src={shot.src} alt={shot.caption} loading="lazy" />}
       </div>
       <div className="body">
-        <div className="meta"><span>{c.client}</span><span>·</span><span>{c.years}</span></div>
+        <div className="meta"><span>{c.client}</span><span>·</span><span>{c.industry}</span></div>
         <h3>{c.title}</h3>
         <p>{c.summary}</p>
         <ul>{c.highlights.slice(0, 3).map(h => <li key={h}>{h}</li>)}</ul>
@@ -31,7 +31,7 @@ function Card({ c }: { c: CaseStudy }) {
         {shot ? <img src={shot.src} alt={shot.caption} loading="lazy" /> : <span aria-hidden>{c.stack[0]}</span>}
       </div>
       <div className="body">
-        <div className="meta">{c.client} · {c.years}</div>
+        <div className="meta">{c.client}</div>
         <h4>{c.title}</h4>
         <p>{c.tagline}</p>
         <div className="chips">{c.stack.slice(0, 4).map(s => <span className="chip" key={s}>{s}</span>)}</div>

@@ -800,7 +800,6 @@ export const CASE_STUDIES: CaseStudy[] = [
 
 /** Everything else, newest first. `slug` links to a case study that covers it. */
 export const ARCHIVE: ArchiveItem[] = [
-  { year: "2026", name: "scope-creep", what: "AI reviewer that scores a pull request against its Linear ticket for scope drift", stack: "LLM prompts, GitHub & Linear MCP" },
   { year: "2026", name: "cmit", what: "First iteration of the card chain-of-custody platform: roles and an append-only custody log", stack: "Next.js, Express, PostgreSQL", slug: "card-custody" },
   { year: "2026", name: "EITS", what: "Second iteration: multi-jurisdiction card & canister custody with an offline floor PWA", stack: "Bun, Hono, Prisma, Next.js", slug: "card-custody" },
   { year: "2026", name: "serial-io-manager", what: "Electron bridge from serial/TCP table hardware to WebSocket servers (early stage)", stack: "Electron, serialport" },

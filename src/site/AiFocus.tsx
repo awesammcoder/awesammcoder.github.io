@@ -50,7 +50,6 @@ const TRENDS: Trend[] = [
     why: "Moving from demo to production means model routing, budgets and tests.",
     proofs: [
       { text: "Haiku / Sonnet / Opus tiering with per-call cost logging and a hard daily budget cap", slug: "devstudiolabs-invitations" },
-      { text: "LLM-as-judge PR reviewer that scores scope drift against the ticket" },
       { text: "Playwright and integration test suites gating every AI-assisted change", slug: "card-custody" },
     ],
   },
@@ -68,7 +67,7 @@ const TRENDS: Trend[] = [
 
 const TOOLBOX = [
   "Claude API", "Claude Agent SDK", "Claude Code", "MCP", "OpenAI API", "Prompt engineering",
-  "LLM-as-judge", "Whisper", "Piper TTS", "openWakeWord", "TensorFlow", "PyTorch",
+  "Whisper", "Piper TTS", "openWakeWord", "TensorFlow", "PyTorch",
 ];
 
 export default function AiFocus() {

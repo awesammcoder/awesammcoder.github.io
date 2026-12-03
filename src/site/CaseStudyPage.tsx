@@ -37,7 +37,7 @@ export default function CaseStudyPage({ slug }: { slug: string }) {
       <div className="case-meta">
         <div><small>Client</small>{c.client}</div>
         <div><small>Role</small>{c.role}</div>
-        <div><small>Timeline</small>{c.years}</div>
+        <div><small>Stack</small>{c.stack.slice(0, 3).join(", ")}</div>
         <div><small>Industry</small>{c.industry}</div>
       </div>
 

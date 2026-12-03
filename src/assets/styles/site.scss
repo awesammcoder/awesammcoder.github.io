@@ -210,7 +210,6 @@
 .archive { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
 .archive th { text-align: left; color: var(--text-3); font-weight: 500; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; padding: 10px 12px; border-bottom: 1px solid var(--line-strong); }
 .archive td { padding: 12px; border-bottom: 1px solid var(--line); vertical-align: top; color: var(--text-2); }
-.archive td:first-child { color: var(--text-3); white-space: nowrap; font-variant-numeric: tabular-nums; }
 .archive td.name { color: var(--text); font-weight: 600; }
 .archive td.stack { color: var(--text-3); font-size: 0.85rem; }
 @media (max-width: 760px) { .archive .stack, .archive th.stack { display: none; } }
