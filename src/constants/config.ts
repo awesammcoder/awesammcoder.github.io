@@ -1,4 +1,4 @@
-import imgAwesammcoder from "../assets/images/personal/awesammcoder-avatar.svg";
+import imgAwesammcoder from "../assets/images/personal/awesammcoder-memoji.webp";
 import imgTuxxFetch1 from "../assets/images/projects/tuxx-fetch-1.png";
 import imgTuxxFetch2 from "../assets/images/projects/tuxx-fetch-2.png";
 import imgChatPilot from "../assets/images/projects/chat-pilot-1.png";

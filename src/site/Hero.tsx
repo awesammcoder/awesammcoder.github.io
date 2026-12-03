@@ -1,7 +1,10 @@
 import { PERSONAL_INFO, SOCIAL_LINKS, CALENDLY } from "../constants/config";
 import { CASE_STUDIES, ARCHIVE, CLIENTS } from "../data/work";
+import { fmt, useLang } from "../i18n";
 
 export default function Hero() {
+  const { t } = useLang();
+  const h = t.hero;
   const shipped = CASE_STUDIES.length + ARCHIVE.filter(a => !a.slug).length;
   const aiProjects = CASE_STUDIES.filter(c => c.categories.includes("ai")).length;
 
@@ -10,19 +13,12 @@ export default function Hero() {
       <div className="wrap">
         <div className="grid">
           <div>
-            <span className="status"><i aria-hidden /> Available for AI & full-stack projects: remote, worldwide</span>
-            <h1>
-              I build <em>AI agents &amp; integrations</em> that do real work, on systems that can't go down.
-            </h1>
-            <p className="lede">
-              I'm {PERSONAL_INFO.name}, an AI integration engineer and full-stack developer with{" "}
-              {PERSONAL_INFO.yearsOfExperience}+ years of shipping production software. I put Claude and OpenAI to work
-              inside real products (agents with guardrails, MCP servers, AI editors, voice assistants) on top of the
-              real-time, high-stakes systems I've built for casinos, fintech and live sports data.
-            </p>
+            <span className="status"><i aria-hidden /> {h.status}</span>
+            <h1>{h.h1Before}<em>{h.h1Em}</em>{h.h1After}</h1>
+            <p className="lede">{fmt(h.lede, { name: PERSONAL_INFO.name, years: PERSONAL_INFO.yearsOfExperience })}</p>
             <div className="ctas">
-              <a className="btn primary" href={CALENDLY.url} target="_blank" rel="noreferrer">Book a free call →</a>
-              <a className="btn" href="#ai">See my AI work</a>
+              <a className="btn primary" href={CALENDLY.url} target="_blank" rel="noreferrer">{h.ctaCall}</a>
+              <a className="btn" href="#ai">{h.ctaAi}</a>
             </div>
             <div className="socials">
               <a href={SOCIAL_LINKS.github.url} target="_blank" rel="noreferrer">GitHub</a>
@@ -32,19 +28,19 @@ export default function Hero() {
           </div>
           <div className="portrait">
             <img src={PERSONAL_INFO.profileImage} alt={PERSONAL_INFO.name} />
-            <div className="badge"><b>{PERSONAL_INFO.location}</b>Works in your time zone</div>
+            <div className="badge"><b>{PERSONAL_INFO.location}</b>{h.badgeSub}</div>
           </div>
         </div>
 
         <div className="stats">
-          <div><b>{PERSONAL_INFO.yearsOfExperience}+</b><span>years shipping production software</span></div>
-          <div><b>{shipped}+</b><span>projects in this portfolio</span></div>
-          <div><b>5</b><span>countries: PH, KH, TH, US and AU teams</span></div>
-          <div><b>{aiProjects}</b><span>AI-powered projects shipped</span></div>
+          <div><b>{PERSONAL_INFO.yearsOfExperience}+</b><span>{h.statYears}</span></div>
+          <div><b>{shipped}+</b><span>{h.statProjects}</span></div>
+          <div><b>{aiProjects}</b><span>{h.statAi}</span></div>
+          <div><b>5</b><span>{h.statCountries}</span></div>
         </div>
 
         <div className="clients">
-          <span>Worked with</span>
+          <span>{h.workedWith}</span>
           {CLIENTS.map(c => <b key={c}>{c}</b>)}
         </div>
       </div>

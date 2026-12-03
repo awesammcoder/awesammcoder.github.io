@@ -1,11 +1,13 @@
 import { TESTIMONIALS } from "../constants/config";
+import { useLang } from "../i18n";
 
 export default function Testimonial() {
+  const { t: tr } = useLang();
   if (!TESTIMONIALS.length) return null;
   return (
     <section className="section" id="testimonials">
       <div className="wrap">
-        <span className="eyebrow" style={{ marginBottom: 24, display: "flex" }}>What clients say</span>
+        <span className="eyebrow" style={{ marginBottom: 24, display: "flex" }}>{tr.testimonial.eyebrow}</span>
         {TESTIMONIALS.map(t => (
           <div className="testimonial" key={t.id}>
             <video controls preload="metadata" poster={t.thumbnail || undefined}>

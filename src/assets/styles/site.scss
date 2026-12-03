@@ -307,3 +307,19 @@
 .toolbox > span:first-child { color: var(--text-3); font-size: 0.85rem; margin-right: 6px; }
 .card .thumb.noimg { display: grid; place-items: center; background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 35%, var(--bg-2)), color-mix(in srgb, var(--accent-2) 30%, var(--bg-2))); }
 .card .thumb.noimg span { font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; color: #fff; opacity: .9; }
+
+// ---------- Language switch ----------
+.lang-switch { display: flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; height: 38px; }
+.lang-switch button { background: none; border: 0; color: var(--text-3); padding: 0 10px; font-size: 0.8rem; font-weight: 600; cursor: pointer; }
+.lang-switch button + button { border-left: 1px solid var(--line); }
+.lang-switch button.on { color: var(--text); background: var(--surface-2); }
+.lang-switch button:hover { color: var(--text); }
+:lang(zh-Hans) .site, .site:lang(zh-Hans) { --font-body: "Inter", "PingFang SC", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif; --font-display: "Space Grotesk", "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+@media (max-width: 480px) {
+  .nav .brand { font-size: 0.92rem; gap: 7px; }
+  .nav .brand .dot { width: 8px; height: 8px; }
+  .nav .icon-btn { width: 34px; height: 34px; }
+  .lang-switch { height: 34px; }
+  .lang-switch button { padding: 0 7px; font-size: 0.74rem; }
+  .nav .wrap > div:last-child { gap: 6px !important; }
+}

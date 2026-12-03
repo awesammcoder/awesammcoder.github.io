@@ -12,6 +12,7 @@ import Contact from "./site/Contact";
 import CaseStudyPage from "./site/CaseStudyPage";
 import { PERSONAL_INFO } from "./constants/config";
 import "./assets/styles/site.scss";
+import { LangProvider, useLang } from "./i18n";
 
 type Mode = "dark" | "light";
 
@@ -23,7 +24,8 @@ const initialMode = (): Mode => {
   return "dark";
 };
 
-function App() {
+function Shell() {
+  const { t } = useLang();
   const [mode, setMode] = useState<Mode>(initialMode);
   const route = useHashRoute();
 
@@ -61,12 +63,14 @@ function App() {
       </main>
       <footer className="footer">
         <div className="wrap">
-          <span>© {new Date().getFullYear()} {PERSONAL_INFO.name}. Built with React + Vite.</span>
-          <span>Screens in case studies use demo data. Client code stays private.</span>
+          <span>© {new Date().getFullYear()} {PERSONAL_INFO.name}. {t.footer.built}</span>
+          <span>{t.footer.note}</span>
         </div>
       </footer>
     </div>
   );
 }
 
-export default App;
+export default function App() {
+  return <LangProvider><Shell /></LangProvider>;
+}
